@@ -645,5 +645,21 @@
   "facebook_post_id": null,
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "am",
+  "source": "bfcm",
+  "products": [
+   "peak-triangle-cat-scratcher"
+  ],
+  "reel": "r_2026-11-29_v1_ig",
+  "story": "bfcm_out_story_11-29_am",
+  "facebook_image": "f_2026-11-29_0",
+  "instagram_media_id": "17986190745136236",
+  "instagram_story_id": "18187908490448961",
+  "facebook_post_id": null,
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
