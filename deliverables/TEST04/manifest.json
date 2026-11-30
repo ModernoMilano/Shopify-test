@@ -1,0 +1,276 @@
+[
+  {
+    "id": "TEST04_A1",
+    "angle": "A - Winter drop: The Milano Reverso Jacket",
+    "hook": "Two jackets in one. Black one side. Cream the other. €120",
+    "hypothesis": "One jacket shown half dark, half light explains the reversible idea in a single glance.",
+    "based_on": "new",
+    "products": [
+      "The Milano Reverso Jacket (Black / Cream)"
+    ],
+    "file_916": "TEST04_A1_TwoInOne_BlackCream_916.jpg",
+    "file_45": "TEST04_A1_TwoInOne_BlackCream_45.jpg",
+    "primary_text": "New: The Milano Reverso Jacket.\nBlack on one side, cream on the other. Fully reversible.\nStand collar, full-length two-way zip, two welt pockets. Lightweight.\n€120. Free shipping. 30-day returns.",
+    "headline": "Two jackets in one",
+    "description": "Free shipping · 30-day returns",
+    "link": null,
+    "handle": "the-milano-reverso-jacket-black-cream",
+    "link_note": "Reverso Jacket is still a draft in Shopify; set the link at placement"
+  },
+  {
+    "id": "TEST04_A2",
+    "angle": "A - Winter drop: The Milano Reverso Jacket",
+    "hook": "Wear it both ways. One jacket. Fully reversible. €120",
+    "hypothesis": "Both sides next to each other show two complete jackets for the price of one.",
+    "based_on": "new",
+    "products": [
+      "The Milano Reverso Jacket (Brown / Beige)"
+    ],
+    "file_916": "TEST04_A2_BothWays_BrownBeige_916.jpg",
+    "file_45": "TEST04_A2_BothWays_BrownBeige_45.jpg",
+    "primary_text": "New: The Milano Reverso Jacket.\nBrown today, beige tomorrow. One jacket, fully reversible.\nStand collar, full-length two-way zip, two welt pockets. Lightweight.\n€120. Free shipping. 30-day returns.",
+    "headline": "Wear it both ways",
+    "description": "Free shipping · 30-day returns",
+    "link": null,
+    "handle": "the-milano-reverso-jacket-brown-beige",
+    "link_note": "Reverso Jacket is still a draft in Shopify; set the link at placement"
+  },
+  {
+    "id": "TEST04_A3",
+    "angle": "A - Winter drop: The Milano Reverso Jacket",
+    "hook": "Flip it. Navy outside, cream inside. Or the other way round. €120",
+    "hypothesis": "A short command with the two sides overlapping makes the reversible feature feel like something you do.",
+    "based_on": "new",
+    "products": [
+      "The Milano Reverso Jacket (Navy / Cream)"
+    ],
+    "file_916": "TEST04_A3_FlipIt_NavyCream_916.jpg",
+    "file_45": "TEST04_A3_FlipIt_NavyCream_45.jpg",
+    "primary_text": "Flip it.\nNavy outside, cream inside. Or the other way round.\nThe Milano Reverso Jacket: fully reversible, lightweight, €120.\nFree shipping. 30-day returns.",
+    "headline": "Flip it. Two jackets in one.",
+    "description": "Free shipping · 30-day returns",
+    "link": null,
+    "handle": "the-milano-reverso-jacket-navy-cream",
+    "link_note": "Reverso Jacket is still a draft in Shopify; set the link at placement"
+  },
+  {
+    "id": "TEST04_A4",
+    "angle": "A - Winter drop: The Milano Reverso Jacket",
+    "hook": "One jacket. Two moods. Dark. Light. €120",
+    "hypothesis": "Naming the two sides as moods sells the choice by occasion instead of by feature.",
+    "based_on": "new",
+    "products": [
+      "The Milano Reverso Jacket (Charcoal / Light Grey)"
+    ],
+    "file_916": "TEST04_A4_TwoMoods_Charcoal_916.jpg",
+    "file_45": "TEST04_A4_TwoMoods_Charcoal_45.jpg",
+    "primary_text": "One jacket. Two moods.\nCharcoal when you want it sharp, light grey when you want it easy.\nThe Milano Reverso Jacket: fully reversible, €120.\nFree shipping. 30-day returns.",
+    "headline": "One jacket. Two moods.",
+    "description": "Free shipping · 30-day returns",
+    "link": null,
+    "handle": "the-milano-reverso-jacket-charcoal-light-grey",
+    "link_note": "Reverso Jacket is still a draft in Shopify; set the link at placement"
+  },
+  {
+    "id": "TEST04_A5",
+    "angle": "A - Winter drop: The Milano Reverso Jacket",
+    "hook": "Four colours. Eight ways to wear it. €120",
+    "hypothesis": "Showing all four colourways as split jackets gives the full range and a simple number to remember.",
+    "based_on": "new",
+    "products": [
+      "The Milano Reverso Jacket (all four colourways)"
+    ],
+    "file_916": "TEST04_A5_FourColours_EightWays_916.jpg",
+    "file_45": "TEST04_A5_FourColours_EightWays_45.jpg",
+    "primary_text": "New: The Milano Reverso Jacket.\nFour colourways, each with two sides: eight ways to wear it.\nFully reversible. Lightweight. €120.\nFree shipping. 30-day returns.",
+    "headline": "Four colours. Eight ways to wear it.",
+    "description": "Free shipping · 30-day returns",
+    "link": null,
+    "handle": [
+      "the-milano-reverso-jacket-black-cream",
+      "the-milano-reverso-jacket-brown-beige",
+      "the-milano-reverso-jacket-navy-cream",
+      "the-milano-reverso-jacket-charcoal-light-grey"
+    ],
+    "link_note": "Reverso Jacket is still a draft in Shopify; set the link at placement"
+  },
+  {
+    "id": "TEST04_A6",
+    "angle": "A - Winter drop: The Milano Reverso Jacket",
+    "hook": "Two jackets in one. Fully reversible. Four colourways. €120",
+    "hypothesis": "A full overview of every dark and light side lets people pick their colour before they click.",
+    "based_on": "new",
+    "products": [
+      "The Milano Reverso Jacket (all four colourways)"
+    ],
+    "file_916": "TEST04_A6_AllFour_BothSides_916.jpg",
+    "file_45": "TEST04_A6_AllFour_BothSides_45.jpg",
+    "primary_text": "Two jackets in one.\nBlack / Cream, Brown / Beige, Navy / Cream, Charcoal / Light Grey.\nThe Milano Reverso Jacket: fully reversible, €120.\nFree shipping. 30-day returns.",
+    "headline": "Two jackets in one · €120",
+    "description": "Free shipping · 30-day returns",
+    "link": null,
+    "handle": [
+      "the-milano-reverso-jacket-black-cream",
+      "the-milano-reverso-jacket-brown-beige",
+      "the-milano-reverso-jacket-navy-cream",
+      "the-milano-reverso-jacket-charcoal-light-grey"
+    ],
+    "link_note": "Reverso Jacket is still a draft in Shopify; set the link at placement"
+  },
+  {
+    "id": "TEST04_A7",
+    "angle": "A - Winter drop: The Milano Reverso Jacket",
+    "hook": "The Winter Edit. Reverso Jacket €120 · Cashmere Lounge Set €200 · Two-Tone Cashmere Set €280",
+    "hypothesis": "Placing the new jacket next to the two bestselling sets borrows their pull and suggests a complete winter wardrobe.",
+    "based_on": "new",
+    "products": [
+      "The Milano Reverso Jacket (Black / Cream)",
+      "Milano Cashmere Lounge Set (Beige)",
+      "Milano Knitted Two-Tone Cashmere Set (Dark Mocha)"
+    ],
+    "file_916": "TEST04_A7_WinterEdit_Three_916.jpg",
+    "file_45": "TEST04_A7_WinterEdit_Three_45.jpg",
+    "primary_text": "The Winter Edit.\nNew in: the Reverso Jacket, €120. Next to the Cashmere Lounge Set, €200, and the Two-Tone Cashmere Set, €280.\nFree shipping. 30-day returns.",
+    "headline": "The Winter Edit",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/the-bestsellers",
+    "handle": "the-milano-reverso-jacket-black-cream",
+    "link_note": "Reverso Jacket is still a draft in Shopify; set the link at placement (collection link given as fallback)"
+  },
+  {
+    "id": "TEST04_A8",
+    "angle": "A - Winter drop: The Milano Reverso Jacket",
+    "hook": "Winter, sorted. Reverso Jacket €120 · Cashmere Lounge Set €200 · Two-Tone Cashmere Set €280",
+    "hypothesis": "Four pieces with prices work as a small winter shop window for people who buy complete looks.",
+    "based_on": "new",
+    "products": [
+      "The Milano Reverso Jacket (Brown / Beige)",
+      "The Milano Reverso Jacket (Navy / Cream)",
+      "Milano Cashmere Lounge Set (Black)",
+      "Milano Knitted Two-Tone Cashmere Set (Grey)"
+    ],
+    "file_916": "TEST04_A8_WinterEdit_Four_916.jpg",
+    "file_45": "TEST04_A8_WinterEdit_Four_45.jpg",
+    "primary_text": "Winter, sorted.\nThe new Reverso Jacket, €120, with the Cashmere Lounge Set, €200, and the Two-Tone Cashmere Set, €280.\nFree shipping. 30-day returns.",
+    "headline": "Winter, sorted",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/the-bestsellers",
+    "handle": [
+      "the-milano-reverso-jacket-brown-beige",
+      "the-milano-reverso-jacket-navy-cream"
+    ],
+    "link_note": "Reverso Jacket is still a draft in Shopify; set the link at placement (collection link given as fallback)"
+  },
+  {
+    "id": "TEST04_B1",
+    "angle": "B - December, building on G1",
+    "hook": "Christmas dinner. Already dressed.",
+    "hypothesis": "The G1 hook at the dinner table, with no alcohol in frame, so it can run in every country.",
+    "based_on": "TEST01_G1 \"Christmas morning. Already dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Navy)"
+    ],
+    "file_916": "TEST04_B1_ChristmasDinner_916.jpg",
+    "file_45": "TEST04_B1_ChristmasDinner_45.jpg",
+    "primary_text": "Candles lit. Table set.\nAnd one set that takes you from the sofa to the table.\nThe Milano Cashmere Lounge Set in Navy · €200.\nFree shipping. 30-day returns.",
+    "headline": "Christmas dinner, already dressed",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-navy"
+  },
+  {
+    "id": "TEST04_B2",
+    "angle": "B - December, building on G1",
+    "hook": "Home for Christmas. Already dressed.",
+    "hypothesis": "Combines the G1 hook with the travel angle that sells in the main account.",
+    "based_on": "TEST01_G1 \"Christmas morning. Already dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Black)"
+    ],
+    "file_916": "TEST04_B2_HomeForChristmas_916.jpg",
+    "file_45": "TEST04_B2_HomeForChristmas_45.jpg",
+    "primary_text": "The flight home, sorted.\nOne set from the gate to the front door.\nThe Milano Cashmere Lounge Set in Black · €200.\nFree shipping. 30-day returns.",
+    "headline": "Home for Christmas, already dressed",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-black"
+  },
+  {
+    "id": "TEST04_B3",
+    "angle": "B - December, building on G1",
+    "hook": "The night before. Already dressed. The Milano Cashmere Lounge Set · €200",
+    "hypothesis": "A quiet evening on the sofa extends the hook to the night before, in an editorial card layout with the price.",
+    "based_on": "TEST01_G1 \"Christmas morning. Already dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Gray)"
+    ],
+    "file_916": "TEST04_B3_TheNightBefore_916.jpg",
+    "file_45": "TEST04_B3_TheNightBefore_45.jpg",
+    "primary_text": "A book, a coffee, nowhere to be.\nThe night before, and you are already dressed for tomorrow.\nThe Milano Cashmere Lounge Set in Gray · €200.\nFree shipping. 30-day returns.",
+    "headline": "The night before, already dressed",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-gray"
+  },
+  {
+    "id": "TEST04_B4",
+    "angle": "B - December, building on G1",
+    "hook": "New year. Already dressed. The Milano Cashmere Lounge Set · €200",
+    "hypothesis": "The G1 hook on a plain product photo tests whether the line works without a scene, and joins it to the studio signal from E2.",
+    "based_on": "TEST01_G1 \"Christmas morning. Already dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)"
+    ],
+    "file_916": "TEST04_B4_NewYear_Studio_916.jpg",
+    "file_45": "TEST04_B4_NewYear_Studio_45.jpg",
+    "primary_text": "New year. Same calm.\nOne set, and the outfit is done for the year.\nThe Milano Cashmere Lounge Set in Beige · €200.\nFree shipping. 30-day returns.",
+    "headline": "New year, already dressed",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-beige"
+  },
+  {
+    "id": "TEST04_C1",
+    "angle": "C - Evergreen, after the Stack",
+    "hook": "Slow mornings, sorted. Cashmere Lounge Set · €200",
+    "hypothesis": "The bestselling set at home with name and price, with no offer: the full-price message for December.",
+    "based_on": "Lounge-set Video Ad 5 (lounge at home)",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)"
+    ],
+    "file_916": "TEST04_C1_SlowMornings_916.jpg",
+    "file_45": "TEST04_C1_SlowMornings_45.jpg",
+    "primary_text": "Espresso, croissant, no rush.\nThe Milano Cashmere Lounge Set in Beige · €200.\nTop and bottom sized separately, S to 2XL.\nFree shipping. 30-day returns.",
+    "headline": "Slow mornings, sorted",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-beige"
+  },
+  {
+    "id": "TEST04_C2",
+    "angle": "C - Evergreen, after the Stack",
+    "hook": "Three pieces. One complete look. The Oliva Set · €190",
+    "hypothesis": "Customers buy complete looks: one photo of the full set with one price makes the bundle the product.",
+    "based_on": "Batch 3 4 (bundle / complete look)",
+    "products": [
+      "Milano Oliva Set"
+    ],
+    "file_916": "TEST04_C2_ThreePieces_Oliva_916.jpg",
+    "file_45": "TEST04_C2_ThreePieces_Oliva_45.jpg",
+    "primary_text": "Three pieces. One complete look.\nCapri Gilet, Signature Long Sleeve and Classico Pants, already matched.\nThe Oliva Set · €190.\nFree shipping. 30-day returns.",
+    "headline": "Three pieces. One complete look.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-oliva-set"
+  },
+  {
+    "id": "TEST04_C3",
+    "angle": "C - Evergreen, after the Stack",
+    "hook": "none (logo, product name and price €200)",
+    "hypothesis": "A clean studio product shot of the bestseller in black, following the signals from E2 and E4.",
+    "based_on": "TEST01_E2 / Jacket Studio 01",
+    "products": [
+      "Milano Cashmere Lounge Set (Black)"
+    ],
+    "file_916": "TEST04_C3_LoungeBlack_Studio_916.jpg",
+    "file_45": "TEST04_C3_LoungeBlack_Studio_45.jpg",
+    "primary_text": "The Milano Cashmere Lounge Set in Black · €200.\nAlso in Beige, Gray and Navy.\nTop and bottom sized separately, S to 2XL.\nFree shipping. 30-day returns.",
+    "headline": "The Milano Cashmere Lounge Set",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-black"
+  }
+]
