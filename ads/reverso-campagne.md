@@ -85,3 +85,4 @@ Claude beheert deze campagne. Dit bestand is de bron van waarheid voor de regels
 | 2026-11-27 03:54 | Observatie, geen actie: campagne staat nog op PAUSED, 26 nov geen spend. Geen ads afgekeurd | EUR 100 | EUR 100 | Totaal sinds lancering ongewijzigd: EUR 350,55 spend, 0 aankopen |
 | 2026-11-28 03:54 | Observatie, geen actie: campagne staat nog op PAUSED, 27 nov geen spend. Geen ads afgekeurd | EUR 100 | EUR 100 | Totaal sinds lancering ongewijzigd: EUR 350,55 spend, 0 aankopen |
 | 2026-11-29 03:54 | Observatie, geen actie: campagne staat nog op PAUSED, 28 nov geen spend. Geen ads afgekeurd | EUR 100 | EUR 100 | Totaal sinds lancering ongewijzigd: EUR 350,55 spend, 0 aankopen |
+| 2026-11-30 03:54 | Observatie, geen actie: campagne staat nog op PAUSED, 29 nov geen spend. Geen ads afgekeurd | EUR 100 | EUR 100 | Totaal sinds lancering ongewijzigd: EUR 350,55 spend, 0 aankopen |
