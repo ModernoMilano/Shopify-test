@@ -723,5 +723,24 @@
   "facebook_post_id": null,
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "products": [
+   "snug-sherpa-pet-blanket"
+  ],
+  "images": [
+   "f_2026-12-01_0"
+  ],
+  "story": "st_2026-12-01",
+  "instagram_media_id": null,
+  "instagram_pending": true,
+  "instagram_error": "Application request limit reached: We restrict certain activity to protect our community (photo/carousel posts blocked since Nov 27; reels and stories still work)",
+  "instagram_story_id": "18493457779112124",
+  "facebook_post_id": null,
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
