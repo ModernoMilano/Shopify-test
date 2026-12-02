@@ -742,5 +742,28 @@
   "facebook_post_id": null,
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "products": [
+   "roam-back-seat-dog-bed",
+   "buddy-plush-dog-toy",
+   "trail-hands-free-dog-leash"
+  ],
+  "images": [
+   "f_2026-12-02_0",
+   "f_2026-12-02_1",
+   "f_2026-12-02_2"
+  ],
+  "story": "st_2026-12-02",
+  "instagram_media_id": null,
+  "instagram_pending": true,
+  "instagram_error": "Application request limit reached: We restrict certain activity to protect our community (photo/carousel posts blocked since Nov 27; reels and stories still work)",
+  "instagram_story_id": "17886196206535362",
+  "facebook_post_id": null,
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
