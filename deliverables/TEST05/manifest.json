@@ -1,0 +1,242 @@
+[
+  {
+    "id": "TEST05_G6",
+    "angle": "G - Holiday season: \"already dressed\" moments",
+    "hook": "Christmas breakfast. Already dressed.",
+    "hypothesis": "The G1 hook at the family breakfast table, in Navy: a new moment and a new colour.",
+    "based_on": "TEST01_G1 \"Christmas morning. Already dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Navy)"
+    ],
+    "file_916": "TEST05_G6_ChristmasBreakfast_Navy_916.jpg",
+    "file_45": "TEST05_G6_ChristmasBreakfast_Navy_45.jpg",
+    "primary_text": "Coffee on, panettone out, everyone at the table.\nAnd one set that takes you through the whole day.\nThe Milano Cashmere Lounge Set in Navy · €200.\nFree shipping. 30-day returns.",
+    "headline": "Christmas breakfast, already dressed",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-navy"
+  },
+  {
+    "id": "TEST05_G7",
+    "angle": "G - Holiday season: \"already dressed\" moments",
+    "hook": "Doorbell. Already dressed.",
+    "hypothesis": "Guests at the door is the moment the \"already dressed\" promise pays off; one word makes the hook faster to read.",
+    "based_on": "TEST01_G1 \"Christmas morning. Already dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Gray)"
+    ],
+    "file_916": "TEST05_G7_Doorbell_Gray_916.jpg",
+    "file_45": "TEST05_G7_Doorbell_Gray_45.jpg",
+    "primary_text": "They are early. You are ready.\nOne set, and you can open the door as you are.\nThe Milano Cashmere Lounge Set in Gray · €200.\nFree shipping. 30-day returns.",
+    "headline": "Doorbell. Already dressed.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-gray"
+  },
+  {
+    "id": "TEST05_G8",
+    "angle": "G - Holiday season: \"already dressed\" moments",
+    "hook": "Presents first. Already dressed. The Milano Cashmere Lounge Set · €200",
+    "hypothesis": "Unwrapping with a child on the sofa adds family warmth to the winning beige set, with the price in the image.",
+    "based_on": "TEST01_G1 \"Christmas morning. Already dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)"
+    ],
+    "file_916": "TEST05_G8_PresentsFirst_Beige_916.jpg",
+    "file_45": "TEST05_G8_PresentsFirst_Beige_45.jpg",
+    "primary_text": "Presents first, breakfast later.\nOne set that takes you through the whole morning.\nThe Milano Cashmere Lounge Set in Beige · €200.\nFree shipping. 30-day returns.",
+    "headline": "Presents first, already dressed",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-beige"
+  },
+  {
+    "id": "TEST05_G9",
+    "angle": "G - Holiday season: \"already dressed\" moments",
+    "hook": "Christmas market. Already dressed.",
+    "hypothesis": "Takes the hook out of the house to an evening out, on the higher-priced Two-Tone set.",
+    "based_on": "TEST01_G1 \"Christmas morning. Already dressed.\"",
+    "products": [
+      "Milano Knitted Two-Tone Cashmere Set (Black)"
+    ],
+    "file_916": "TEST05_G9_ChristmasMarket_Black_916.jpg",
+    "file_45": "TEST05_G9_ChristmasMarket_Black_45.jpg",
+    "primary_text": "Lights on, hands in your pockets.\nCashmere blend knit with a contrast side stripe.\nThe Two-Tone Cashmere Set · €280.\nFree shipping. 30-day returns.",
+    "headline": "Christmas market, already dressed",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-knitted-two-tone-cashmere-set-black"
+  },
+  {
+    "id": "TEST05_G10",
+    "angle": "G - Holiday season: \"already dressed\" moments",
+    "hook": "In-laws at one. Already dressed.",
+    "hypothesis": "A little humour about the family visit makes the hook feel personal and shareable.",
+    "based_on": "TEST01_G1 \"Christmas morning. Already dressed.\"",
+    "products": [
+      "Milano Knitted Two-Tone Cashmere Set (Grey)"
+    ],
+    "file_916": "TEST05_G10_InLawsAtOne_Grey_916.jpg",
+    "file_45": "TEST05_G10_InLawsAtOne_Grey_45.jpg",
+    "primary_text": "Out the door on time, for once.\nCashmere blend knit with a contrast side stripe.\nThe Two-Tone Cashmere Set · €280.\nFree shipping. 30-day returns.",
+    "headline": "In-laws at one. Already dressed.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-knitted-two-tone-cashmere-set-grey"
+  },
+  {
+    "id": "TEST05_H1",
+    "angle": "H - New Year's Eve, dressed",
+    "hook": "New Year's Eve. Dressed, not overdressed.",
+    "hypothesis": "Arriving at friends in the black set answers the question of what to wear to a house party.",
+    "based_on": "new",
+    "products": [
+      "Milano Cashmere Lounge Set (Black)"
+    ],
+    "file_916": "TEST05_H1_NotOverdressed_916.jpg",
+    "file_45": "TEST05_H1_NotOverdressed_45.jpg",
+    "primary_text": "New Year's Eve at their place.\nSharp enough for the party, comfortable until the last guest leaves.\nThe Milano Cashmere Lounge Set in Black · €200.\nFree shipping. 30-day returns.",
+    "headline": "Dressed, not overdressed",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-black"
+  },
+  {
+    "id": "TEST05_H2",
+    "angle": "H - New Year's Eve, dressed",
+    "hook": "Ten seconds to midnight. Dressed for it.",
+    "hypothesis": "The countdown moment with fireworks gives the black set a clear occasion.",
+    "based_on": "new",
+    "products": [
+      "Milano Cashmere Lounge Set (Black)"
+    ],
+    "file_916": "TEST05_H2_TenSeconds_916.jpg",
+    "file_45": "TEST05_H2_TenSeconds_45.jpg",
+    "primary_text": "Ten seconds to midnight.\nThe Milano Cashmere Lounge Set in Black · €200.\nTop and bottom sized separately, S to 2XL.\nFree shipping. 30-day returns.",
+    "headline": "Ten seconds to midnight",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-black"
+  },
+  {
+    "id": "TEST05_H3",
+    "angle": "H - New Year's Eve, dressed",
+    "hook": "Staying in tonight. Still dressed.",
+    "hypothesis": "For the man who spends the evening at home: the same idea as G1, moved to New Year's Eve.",
+    "based_on": "TEST01_G1 \"Christmas morning. Already dressed.\"",
+    "products": [
+      "Milano Knitted Two-Tone Cashmere Set (Black)"
+    ],
+    "file_916": "TEST05_H3_StayingIn_916.jpg",
+    "file_45": "TEST05_H3_StayingIn_45.jpg",
+    "primary_text": "No party, no problem.\nCashmere blend knit with a contrast side stripe.\nThe Two-Tone Cashmere Set · €280.\nFree shipping. 30-day returns.",
+    "headline": "Staying in. Still dressed.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-knitted-two-tone-cashmere-set-black"
+  },
+  {
+    "id": "TEST05_H4",
+    "angle": "H - New Year's Eve, dressed",
+    "hook": "New Year's Eve, dressed. Comfortable until midnight. And well after. The Milano Cashmere Lounge Set · €200",
+    "hypothesis": "The occasion on a plain product photo, to compare a product-only version against the three scenes.",
+    "based_on": "new",
+    "products": [
+      "Milano Cashmere Lounge Set (Black)"
+    ],
+    "file_916": "TEST05_H4_NYE_Studio_916.jpg",
+    "file_45": "TEST05_H4_NYE_Studio_45.jpg",
+    "primary_text": "New Year's Eve, dressed.\nComfortable until midnight. And well after.\nThe Milano Cashmere Lounge Set in Black · €200.\nFree shipping. 30-day returns.",
+    "headline": "New Year's Eve, dressed",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-black"
+  },
+  {
+    "id": "TEST05_I1",
+    "angle": "I - Cashmere weather (Winter Drop)",
+    "hook": "Cashmere weather. The Courmayeur Pure Cashmere Set · €450",
+    "hypothesis": "Two words that tie cold weather to the top product of the Winter Drop, on the real styled product photo.",
+    "based_on": "new",
+    "products": [
+      "Courmayeur Pure Cashmere Set (Camel)"
+    ],
+    "file_916": "TEST05_I1_CashmereWeather_Camel_916.jpg",
+    "file_45": "TEST05_I1_CashmereWeather_Camel_45.jpg",
+    "primary_text": "It is cashmere weather.\nThe Courmayeur Pure Cashmere Set: zip-through hoodie and matching trousers in 100% cashmere.\n€450. Free shipping. 30-day returns.",
+    "headline": "Cashmere weather",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/courmayeur-pure-cashmere-set-camel"
+  },
+  {
+    "id": "TEST05_I2",
+    "angle": "I - Cashmere weather (Winter Drop)",
+    "hook": "It's cashmere weather. 100% cashmere. Four colours. €450",
+    "hypothesis": "All four colours with the material and price up front qualify the click for a €450 product.",
+    "based_on": "new",
+    "products": [
+      "Courmayeur Pure Cashmere Set (Camel, Charcoal, Light Grey, Blue)"
+    ],
+    "file_916": "TEST05_I2_CashmereWeather_FourColours_916.jpg",
+    "file_45": "TEST05_I2_CashmereWeather_FourColours_45.jpg",
+    "primary_text": "New: the Courmayeur Pure Cashmere Set.\n100% cashmere, in Camel, Charcoal, Light Grey and Blue.\nTop and bottom sized separately, S to 2XL. €450.\nFree shipping. 30-day returns.",
+    "headline": "It's cashmere weather",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/courmayeur-pure-cashmere-set-camel"
+  },
+  {
+    "id": "TEST05_I3",
+    "angle": "I - Cashmere weather (Winter Drop)",
+    "hook": "Cold out. Warm in. The Cortina Hooded Knit Set · cashmere-wool blend · €250",
+    "hypothesis": "The same cold-weather idea at a lower price point, to see which price level the angle can carry.",
+    "based_on": "new",
+    "products": [
+      "Cortina Hooded Knit Set (Grey)"
+    ],
+    "file_916": "TEST05_I3_ColdOutWarmIn_Cortina_916.jpg",
+    "file_45": "TEST05_I3_ColdOutWarmIn_Cortina_45.jpg",
+    "primary_text": "Cold out. Warm in.\nThe Cortina Hooded Knit Set: a textured-knit hoodie and trousers in a cashmere-wool blend.\n€250. Free shipping. 30-day returns.",
+    "headline": "Cold out. Warm in.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/cortina-hooded-knit-set-grey"
+  },
+  {
+    "id": "TEST05_J1",
+    "angle": "J - Treat yourself",
+    "hook": "To: me. From: me. The Courmayeur Pure Cashmere Set · €450",
+    "hypothesis": "A gift tag addressed to himself gives the self-buyer permission, on the most giftable product.",
+    "based_on": "new",
+    "products": [
+      "Courmayeur Pure Cashmere Set (Charcoal)"
+    ],
+    "file_916": "TEST05_J1_ToMeFromMe_Charcoal_916.jpg",
+    "file_45": "TEST05_J1_ToMeFromMe_Charcoal_45.jpg",
+    "primary_text": "To: me. From: me.\nThe Courmayeur Pure Cashmere Set: 100% cashmere, zip-through hoodie and matching trousers.\n€450. Free shipping. 30-day returns.",
+    "headline": "To: me. From: me.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/courmayeur-pure-cashmere-set-charcoal"
+  },
+  {
+    "id": "TEST05_J2",
+    "angle": "J - Treat yourself",
+    "hook": "The last name on your list: yours.",
+    "hypothesis": "Speaks to the man who has finished his gift shopping and has not bought anything for himself.",
+    "based_on": "new",
+    "products": [
+      "Milano Cashmere Lounge Set (Navy)"
+    ],
+    "file_916": "TEST05_J2_LastNameOnYourList_916.jpg",
+    "file_45": "TEST05_J2_LastNameOnYourList_45.jpg",
+    "primary_text": "Everyone else is taken care of.\nThe Milano Cashmere Lounge Set in Navy · €200.\nTop and bottom sized separately, S to 2XL.\nFree shipping. 30-day returns.",
+    "headline": "The last name on your list: yours",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-navy"
+  },
+  {
+    "id": "TEST05_J3",
+    "angle": "J - Treat yourself",
+    "hook": "Everyone else is sorted. Your turn. The Cervinia Turtleneck · €80",
+    "hypothesis": "An €80 entry product makes treating yourself an easy decision and tests a lower price in this account.",
+    "based_on": "new",
+    "products": [
+      "Cervinia Turtleneck (Camel, Cream, Navy, Charcoal)"
+    ],
+    "file_916": "TEST05_J3_YourTurn_Cervinia_916.jpg",
+    "file_45": "TEST05_J3_YourTurn_Cervinia_45.jpg",
+    "primary_text": "Everyone else is sorted. Your turn.\nThe Cervinia Turtleneck: a classic roll-neck in a soft, fine knit.\nNine colours. €80. Free shipping. 30-day returns.",
+    "headline": "Everyone else is sorted. Your turn.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/cervinia-turtleneck-camel"
+  }
+]
