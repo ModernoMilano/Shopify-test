@@ -765,5 +765,26 @@
   "facebook_post_id": null,
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "gift_guide",
+  "products": [
+   "purr-tilted-ceramic-cat-bowl",
+   "flutter-cat-play-station",
+   "orbit-felt-cat-tunnel-bed"
+  ],
+  "assets": [
+   "f_2026-12-03_0",
+   "f_2026-12-03_1",
+   "f_2026-12-03_2",
+   "st_2026-12-03"
+  ],
+  "instagram_media_id": "18115083896240180",
+  "instagram_story_id": "18120769082097883",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
