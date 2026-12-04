@@ -786,5 +786,23 @@
   "instagram_story_id": "18120769082097883",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "playful",
+  "products": [
+   "frost-harness-winter-dog-jacket"
+  ],
+  "assets": [
+   "r_2026-12-04_v2_ig",
+   "st_2026-12-04_v2",
+   "f_2026-12-04_0"
+  ],
+  "instagram_media_id": "17890252017623294",
+  "instagram_story_id": "17916625920594037",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
