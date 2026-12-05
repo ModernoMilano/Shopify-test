@@ -804,5 +804,22 @@
   "instagram_story_id": "17916625920594037",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "gift_idea",
+  "products": [
+   "cloud-plush-pet-blanket"
+  ],
+  "assets": [
+   "f_2026-12-05_0",
+   "st_2026-12-05_v2"
+  ],
+  "instagram_media_id": "18150157717586452",
+  "instagram_story_id": "18133563859873882",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
