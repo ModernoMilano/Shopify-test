@@ -821,5 +821,22 @@
   "instagram_story_id": "18133563859873882",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "brand_story",
+  "products": [
+   "chaise-velvet-storage-pet-sofa"
+  ],
+  "assets": [
+   "f_2026-12-06_0",
+   "st_2026-12-06"
+  ],
+  "instagram_media_id": "18154856332481011",
+  "instagram_story_id": "18417476341091987",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
