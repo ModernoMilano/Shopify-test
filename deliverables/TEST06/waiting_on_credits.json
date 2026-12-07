@@ -1,0 +1,65 @@
+{
+  "note": "Concepts that need a new image. One image costs 2 credits; 8 images = 16 credits, about 20 with room for retakes.",
+  "credits_per_image": 2,
+  "images": 8,
+  "credits_needed": 16,
+  "credits_recommended": 20,
+  "concepts": [
+    {
+      "id": "G16",
+      "angle": "G",
+      "hook": "Wrapping the last one. Already dressed.",
+      "scene": "Evening before Christmas, man seen from behind at a table wrapping the last gift",
+      "product": "Milano Cashmere Lounge Set (Black)"
+    },
+    {
+      "id": "G17",
+      "angle": "G",
+      "hook": "Star on the tree. Already dressed.",
+      "scene": "Man seen from behind placing the star on the tree, a child handing him ornaments",
+      "product": "Milano Cashmere Lounge Set (Navy)"
+    },
+    {
+      "id": "G18",
+      "angle": "G",
+      "hook": "Kids up at six. Already dressed.",
+      "scene": "Christmas morning on the stairs, a child in pyjamas pulling him by the hand towards the tree",
+      "product": "Milano Knitted Two-Tone Cashmere Set (Dark Mocha)"
+    },
+    {
+      "id": "G19",
+      "angle": "G",
+      "hook": "Lunch is in the oven. Already dressed.",
+      "scene": "Kitchen on Christmas Day, man seen from behind at the oven, table being set behind him",
+      "product": "Milano Cashmere Lounge Set (Beige)"
+    },
+    {
+      "id": "G20",
+      "angle": "G",
+      "hook": "Film at four. Already dressed.",
+      "scene": "Christmas afternoon, family on the sofa seen from behind, tree lights, blanket",
+      "product": "Milano Knitted Two-Tone Cashmere Set (Grey)"
+    },
+    {
+      "id": "A10",
+      "angle": "A",
+      "hook": "Tomorrow, decided.",
+      "scene": "One Lounge Set laid out on a chair by the bed for the next morning",
+      "product": "Milano Cashmere Lounge Set (Black)"
+    },
+    {
+      "id": "A11",
+      "angle": "A",
+      "hook": "A whole wardrobe. One shelf.",
+      "scene": "Open wardrobe with a single shelf holding the four colours neatly folded",
+      "product": "Milano Cashmere Lounge Set (Beige, Gray, Navy, Black)"
+    },
+    {
+      "id": "K6",
+      "angle": "K",
+      "hook": "One set. Every day of the holidays.",
+      "scene": "Man seen from behind at the window on a quiet morning between Christmas and New Year",
+      "product": "Milano Cashmere Lounge Set (Gray)"
+    }
+  ]
+}

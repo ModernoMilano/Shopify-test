@@ -1,0 +1,246 @@
+[
+  {
+    "id": "TEST06_A5",
+    "angle": "A - Fewer decisions (iterations on TEST01 A3)",
+    "hook": "Fewer decisions. Better dressed. The Milano Cashmere Lounge Set · €200",
+    "hypothesis": "A3 sold with this line as its headline; here the line itself is in the image, with the Lounge Set named and priced.",
+    "based_on": "TEST01_A3 \"Fewer decisions. Better dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)",
+      "Milano Cashmere Lounge Set (Black)",
+      "Milano Knitted Two-Tone Cashmere Set (Dark Mocha)"
+    ],
+    "file_916": "TEST06_A5_FewerDecisions_Rail_916.jpg",
+    "file_45": "TEST06_A5_FewerDecisions_Rail_45.jpg",
+    "primary_text": "Top and bottom made to go together.\nPut one set on and the outfit is done.\nThe Milano Cashmere Lounge Set · €200.\nFree shipping. 30-day returns.",
+    "headline": "Fewer decisions. Better dressed.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/the-bestsellers"
+  },
+  {
+    "id": "TEST06_A6",
+    "angle": "A - Fewer decisions (iterations on TEST01 A3)",
+    "hook": "Four colours. One decision. The Milano Cashmere Lounge Set · €200",
+    "hypothesis": "Reduces the whole purchase to one choice (the colour), shown as a stack of the four colours.",
+    "based_on": "TEST01_A3 \"Fewer decisions. Better dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige, Gray, Navy, Black)"
+    ],
+    "file_916": "TEST06_A6_FourColoursOneDecision_916.jpg",
+    "file_45": "TEST06_A6_FourColoursOneDecision_45.jpg",
+    "primary_text": "The only thing left to decide is the colour.\nThe Milano Cashmere Lounge Set · €200.\nTop and bottom sized separately, S to 2XL.\nFree shipping. 30-day returns.",
+    "headline": "Four colours. One decision.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/cashmere-lounge-sets"
+  },
+  {
+    "id": "TEST06_A7",
+    "angle": "A - Fewer decisions (iterations on TEST01 A3)",
+    "hook": "Pick a colour. You're dressed. The Milano Cashmere Lounge Set · €200",
+    "hypothesis": "The same idea as a plain product overview, to test a real-photo version against the scene versions.",
+    "based_on": "TEST01_A3 \"Fewer decisions. Better dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige, Black, Navy, Gray)"
+    ],
+    "file_916": "TEST06_A7_PickAColour_916.jpg",
+    "file_45": "TEST06_A7_PickAColour_45.jpg",
+    "primary_text": "Pick a colour. You're dressed.\nThe Milano Cashmere Lounge Set in Beige, Black, Navy or Gray · €200.\nFree shipping. 30-day returns.",
+    "headline": "Pick a colour. You're dressed.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/cashmere-lounge-sets"
+  },
+  {
+    "id": "TEST06_A8",
+    "angle": "A - Fewer decisions (iterations on TEST01 A3)",
+    "hook": "Top. Bottom. Done. The Milano Cashmere Lounge Set · €200",
+    "hypothesis": "Three words explain what a set is and why it saves a decision.",
+    "based_on": "TEST01_A3 \"Fewer decisions. Better dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Black)"
+    ],
+    "file_916": "TEST06_A8_TopBottomDone_916.jpg",
+    "file_45": "TEST06_A8_TopBottomDone_45.jpg",
+    "primary_text": "Top. Bottom. Done.\nThe Milano Cashmere Lounge Set in Black · €200.\nTop and bottom sized separately, S to 2XL.\nFree shipping. 30-day returns.",
+    "headline": "Top. Bottom. Done.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-black"
+  },
+  {
+    "id": "TEST06_A9",
+    "angle": "A - Fewer decisions (iterations on TEST01 A3)",
+    "hook": "One decision. Dressed all day.",
+    "hypothesis": "The decision angle on the studio photo that got an add-to-cart and a checkout as TEST01 E2.",
+    "based_on": "TEST01_A3 \"Fewer decisions. Better dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)"
+    ],
+    "file_916": "TEST06_A9_OneDecisionAllDay_916.jpg",
+    "file_45": "TEST06_A9_OneDecisionAllDay_45.jpg",
+    "primary_text": "One decision in the morning.\nDressed until the evening.\nThe Milano Cashmere Lounge Set in Beige · €200.\nFree shipping. 30-day returns.",
+    "headline": "One decision. Dressed all day.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-beige"
+  },
+  {
+    "id": "TEST06_G11",
+    "angle": "G - Holiday season: \"already dressed\" (iterations on G1)",
+    "hook": "Christmas morning. Already dressed. The Milano Cashmere Lounge Set · €200",
+    "hypothesis": "G1 unchanged except for the product name and price in the image: tests whether showing the price lifts or lowers sales.",
+    "based_on": "TEST01_G1 \"Christmas morning. Already dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)"
+    ],
+    "file_916": "TEST06_G11_ChristmasMorning_Price_916.jpg",
+    "file_45": "TEST06_G11_ChristmasMorning_Price_45.jpg",
+    "primary_text": "The tree, the fire, the coffee.\nAnd one set that takes you through the whole day.\nThe Milano Cashmere Lounge Set · €200.\nFree shipping. 30-day returns.",
+    "headline": "Christmas morning, already dressed",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-beige"
+  },
+  {
+    "id": "TEST06_G12",
+    "angle": "G - Holiday season: \"already dressed\" (iterations on G1)",
+    "hook": "Up first. Already dressed.",
+    "hypothesis": "The G1 photo cropped closer so the set fills more of the feed, with a new first line.",
+    "based_on": "TEST01_G1 \"Christmas morning. Already dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)"
+    ],
+    "file_916": "TEST06_G12_UpFirst_CloseCrop_916.jpg",
+    "file_45": "TEST06_G12_UpFirst_CloseCrop_45.jpg",
+    "primary_text": "First one up, coffee in hand.\nOne set that takes you through the whole day.\nThe Milano Cashmere Lounge Set · €200.\nFree shipping. 30-day returns.",
+    "headline": "Up first. Already dressed.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-beige"
+  },
+  {
+    "id": "TEST06_G13",
+    "angle": "G - Holiday season: \"already dressed\" (iterations on G1)",
+    "hook": "Christmas afternoon. Still dressed.",
+    "hypothesis": "Moves the hook to the afternoon by the fire, seen through his own eyes, in Gray.",
+    "based_on": "TEST01_G1 \"Christmas morning. Already dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Gray)"
+    ],
+    "file_916": "TEST06_G13_ChristmasAfternoon_Fireside_916.jpg",
+    "file_45": "TEST06_G13_ChristmasAfternoon_Fireside_45.jpg",
+    "primary_text": "Fire on, feet up, nowhere to be.\nThe Milano Cashmere Lounge Set in Gray · €200.\nTop and bottom sized separately, S to 2XL.\nFree shipping. 30-day returns.",
+    "headline": "Christmas afternoon. Still dressed.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-gray"
+  },
+  {
+    "id": "TEST06_G14",
+    "angle": "G - Holiday season: \"already dressed\" (iterations on G1)",
+    "hook": "Opened at 8:00. Wearing it by 8:05.",
+    "hypothesis": "The same morning from the gift side: he puts it on the moment he opens it.",
+    "based_on": "TEST01_G1 \"Christmas morning. Already dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)"
+    ],
+    "file_916": "TEST06_G14_OpenedAtEight_916.jpg",
+    "file_45": "TEST06_G14_OpenedAtEight_45.jpg",
+    "primary_text": "Opened at 8:00. Wearing it by 8:05.\nThe Milano Cashmere Lounge Set in Beige · €200.\nFree shipping. 30-day returns.",
+    "headline": "Opened at 8:00. Wearing it by 8:05.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-beige"
+  },
+  {
+    "id": "TEST06_G15",
+    "angle": "G - Holiday season: \"already dressed\" (iterations on G1)",
+    "hook": "Unwrapped. Already dressed.",
+    "hypothesis": "The G1 hook on the Two-Tone set, the second most-ordered product in the main account.",
+    "based_on": "TEST01_G1 \"Christmas morning. Already dressed.\"",
+    "products": [
+      "Milano Knitted Two-Tone Cashmere Set (Dark Mocha)"
+    ],
+    "file_916": "TEST06_G15_Unwrapped_TwoTone_916.jpg",
+    "file_45": "TEST06_G15_Unwrapped_TwoTone_45.jpg",
+    "primary_text": "Unwrapped, and on before breakfast.\nCashmere blend knit with a contrast side stripe.\nThe Two-Tone Cashmere Set · €280.\nFree shipping. 30-day returns.",
+    "headline": "Unwrapped. Already dressed.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-knitted-two-tone-cashmere-set-dark-mocha"
+  },
+  {
+    "id": "TEST06_K1",
+    "angle": "K - New angles",
+    "hook": "One set. Every day of the holidays. 24 Dec · 25 Dec · 26 Dec · 31 Dec · 1 Jan. The Milano Cashmere Lounge Set · €200",
+    "hypothesis": "A light visual joke (the same set on five dates) makes the point that one purchase covers the whole holiday.",
+    "based_on": "new",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)"
+    ],
+    "file_916": "TEST06_K1_EveryDayOfTheHolidays_916.jpg",
+    "file_45": "TEST06_K1_EveryDayOfTheHolidays_45.jpg",
+    "primary_text": "Christmas Eve to New Year's Day.\nOne set, worn every day in between.\nThe Milano Cashmere Lounge Set · €200.\nFree shipping. 30-day returns.",
+    "headline": "One set. Every day of the holidays.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-beige"
+  },
+  {
+    "id": "TEST06_K2",
+    "angle": "K - New angles",
+    "hook": "To: me. From: me. The Milano Cashmere Lounge Set · €200",
+    "hypothesis": "Gives the man who has bought for everyone else permission to buy for himself, on the bestseller at full price.",
+    "based_on": "new",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)"
+    ],
+    "file_916": "TEST06_K2_ToMeFromMe_916.jpg",
+    "file_45": "TEST06_K2_ToMeFromMe_45.jpg",
+    "primary_text": "To: me. From: me.\nEveryone else is sorted. This one is yours.\nThe Milano Cashmere Lounge Set · €200.\nFree shipping. 30-day returns.",
+    "headline": "To: me. From: me.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-beige"
+  },
+  {
+    "id": "TEST06_K3",
+    "angle": "K - New angles",
+    "hook": "The set he actually wears.",
+    "hypothesis": "For gift buyers: promises the present gets used, shown as two boxed sets.",
+    "based_on": "new",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)",
+      "Milano Cashmere Lounge Set (Gray)"
+    ],
+    "file_916": "TEST06_K3_ActuallyWears_916.jpg",
+    "file_45": "TEST06_K3_ActuallyWears_45.jpg",
+    "primary_text": "Not another gift for the back of the wardrobe.\nThe Milano Cashmere Lounge Set · €200. Four colours.\nTop and bottom sized separately, S to 2XL.\nFree shipping. 30-day returns.",
+    "headline": "The set he actually wears",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/cashmere-lounge-sets"
+  },
+  {
+    "id": "TEST06_K4",
+    "angle": "K - New angles",
+    "hook": "Our most-ordered set. The Milano Cashmere Lounge Set · €200",
+    "hypothesis": "Social proof instead of a lifestyle scene: the set that tops the Bestsellers page.",
+    "based_on": "new",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)",
+      "Milano Cashmere Lounge Set (Black)"
+    ],
+    "file_916": "TEST06_K4_MostOrderedSet_916.jpg",
+    "file_45": "TEST06_K4_MostOrderedSet_45.jpg",
+    "primary_text": "Our most-ordered set.\nThe Milano Cashmere Lounge Set in Beige, Black, Gray or Navy · €200.\nTop and bottom sized separately, S to 2XL.\nFree shipping. 30-day returns.",
+    "headline": "Our most-ordered set",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/cashmere-lounge-sets"
+  },
+  {
+    "id": "TEST06_K5",
+    "angle": "K - New angles",
+    "hook": "Home. Out. Away. Same set. The Milano Cashmere Lounge Set · €200",
+    "hypothesis": "Four scenes of the same beige set show that one purchase works everywhere.",
+    "based_on": "new",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)"
+    ],
+    "file_916": "TEST06_K5_HomeOutAway_916.jpg",
+    "file_45": "TEST06_K5_HomeOutAway_45.jpg",
+    "primary_text": "By the tree, at the counter, on the terrace, in the hotel.\nSame set every time.\nThe Milano Cashmere Lounge Set · €200.\nFree shipping. 30-day returns.",
+    "headline": "Home. Out. Away. Same set.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-beige"
+  }
+]
