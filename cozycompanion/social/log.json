@@ -838,5 +838,22 @@
   "instagram_story_id": "18417476341091987",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "care_tip",
+  "products": [
+   "savor-bone-lick-mat"
+  ],
+  "assets": [
+   "f_2026-12-07_0",
+   "st_2026-12-07"
+  ],
+  "instagram_media_id": "18134078327484731",
+  "instagram_story_id": "18115646069462590",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
