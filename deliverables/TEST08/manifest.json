@@ -1,0 +1,206 @@
+[
+  {
+    "id": "TEST08_01",
+    "number": 1,
+    "angle": "H - Don't wait until it's too late (holiday gifting)",
+    "ad_type": "Studio product photo on a light ground",
+    "logo": "No logo",
+    "hook": "Don't wait until it's too late.",
+    "second_line": "none",
+    "based_on": "Based on the Jacket Studio winner",
+    "products": [
+      "Milano Cashmere Lounge Set (Black)"
+    ],
+    "file_916": "TEST08_01_Studio_Black_916.jpg",
+    "file_45": "TEST08_01_Studio_Black_45.jpg",
+    "primary_text": "Don't wait until it's too late.\nThe gift he'll actually wear: the Milano Cashmere Lounge Set in Black · €200.\nFree shipping. 30-day returns.",
+    "headline": "Don't wait until it's too late",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-black",
+    "base_photo": "Real Shopify product photo (Lounge Set Black)."
+  },
+  {
+    "id": "TEST08_02",
+    "number": 2,
+    "angle": "H - Don't wait until it's too late (holiday gifting)",
+    "ad_type": "Travel photo with model, face out of frame",
+    "logo": "Logo at the bottom",
+    "hook": "Don't wait until it's too late.",
+    "second_line": "Christmas comes fast.",
+    "based_on": "Based on the Travel winner",
+    "products": [
+      "Milano Cashmere Lounge Set (Gray)"
+    ],
+    "file_916": "TEST08_02_Travel_Gray_916.jpg",
+    "file_45": "TEST08_02_Travel_Gray_45.jpg",
+    "primary_text": "Don't wait until it's too late.\nChristmas comes fast. Give him the set he'll travel, lounge and live in.\nThe Milano Cashmere Lounge Set in Gray · €200.\nFree shipping. 30-day returns.",
+    "headline": "Don't wait until it's too late",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-gray",
+    "base_photo": "Train photo, Lounge Set Gray. Used in TEST02 A2, which has not run."
+  },
+  {
+    "id": "TEST08_03",
+    "number": 3,
+    "angle": "H - Don't wait until it's too late (holiday gifting)",
+    "ad_type": "Flat lay on a bed with a story text box",
+    "logo": "No logo",
+    "hook": "Don't wait until it's too late.",
+    "second_line": "his gift: already packed",
+    "based_on": "Based on the UGC bundle winner",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)"
+    ],
+    "file_916": "TEST08_03_StoryFlatLay_Beige_916.jpg",
+    "file_45": "TEST08_03_StoryFlatLay_Beige_45.jpg",
+    "primary_text": "Don't wait until it's too late.\nHis gift, already packed: the Milano Cashmere Lounge Set in Beige · €200.\nFree shipping. 30-day returns.",
+    "headline": "Don't wait until it's too late",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-beige",
+    "base_photo": "Suitcase flat lay, Lounge Set Beige. Used in TEST01 D3, whose ad set is paused."
+  },
+  {
+    "id": "TEST08_04",
+    "number": 4,
+    "angle": "H - Don't wait until it's too late (holiday gifting)",
+    "ad_type": "First-person travel shot with a reminder notification",
+    "logo": "No logo",
+    "hook": "Don't wait until it's too late.",
+    "second_line": "none",
+    "based_on": "Based on the selfie / UGC winner",
+    "products": [
+      "Milano Cashmere Lounge Set (Black)"
+    ],
+    "file_916": "TEST08_04_Reminder_Black_916.jpg",
+    "file_45": "TEST08_04_Reminder_Black_45.jpg",
+    "primary_text": "Reminder: Christmas gift for him.\nDon't wait until it's too late.\nThe Milano Cashmere Lounge Set in Black · €200.\nFree shipping. 30-day returns.",
+    "headline": "Don't wait until it's too late",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-black",
+    "base_photo": "Airport lounge photo, Lounge Set Black. Used in TEST01 D2 (paused) and TEST04 B2 (not run). There is no mirror selfie that is not live, so this uses a first-person shot instead."
+  },
+  {
+    "id": "TEST08_05",
+    "number": 5,
+    "angle": "H - Don't wait until it's too late (holiday gifting)",
+    "ad_type": "Catalogue grid of four bestsellers with name and price",
+    "logo": "Logo at the bottom",
+    "hook": "Don't wait until it's too late.",
+    "second_line": "Four bestsellers. One easy gift.",
+    "based_on": "Based on the Catalog winner",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)",
+      "Milano Cashmere Lounge Set (Black)",
+      "Milano Knitted Two-Tone Cashmere Set (Dark Mocha)",
+      "Milano Knitted Cashmere Set (Champagne)"
+    ],
+    "file_916": "TEST08_05_Catalogue_Bestsellers_916.jpg",
+    "file_45": "TEST08_05_Catalogue_Bestsellers_45.jpg",
+    "primary_text": "Don't wait until it's too late.\nFour bestsellers, one easy gift. From €200.\nFree shipping. 30-day returns.",
+    "headline": "Don't wait until it's too late",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/the-bestsellers",
+    "base_photo": "Real Shopify product photos of the four sets."
+  },
+  {
+    "id": "TEST08_06",
+    "number": 6,
+    "angle": "H - Don't wait until it's too late (holiday gifting)",
+    "ad_type": "Typography only on a dark ground",
+    "logo": "Logo large at the bottom",
+    "hook": "Don't wait until it's too late.",
+    "second_line": "Christmas comes fast · Order early",
+    "based_on": "new",
+    "products": [
+      "Milano Cashmere Lounge Set (Black)"
+    ],
+    "file_916": "TEST08_06_Typography_Dark_916.jpg",
+    "file_45": "TEST08_06_Typography_Dark_45.jpg",
+    "primary_text": "Don't wait until it's too late.\nChristmas comes fast. Order his gift early: the Milano Cashmere Lounge Set · €200.\nFree shipping. 30-day returns.",
+    "headline": "Don't wait until it's too late",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-black",
+    "base_photo": "No photo."
+  },
+  {
+    "id": "TEST08_07",
+    "number": 7,
+    "angle": "H - Don't wait until it's too late (holiday gifting)",
+    "ad_type": "Hands tying the ribbon, hook on a gift tag",
+    "logo": "Logo small on the tag",
+    "hook": "Don't wait until it's too late.",
+    "second_line": "none (the hook is on the tag)",
+    "based_on": "Based on the Unboxing winner",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)"
+    ],
+    "file_916": "TEST08_07_GiftTag_Beige_916.jpg",
+    "file_45": "TEST08_07_GiftTag_Beige_45.jpg",
+    "primary_text": "Don't wait until it's too late.\nWrapped, tied and ready: the Milano Cashmere Lounge Set in Beige · €200.\nFree shipping. 30-day returns.",
+    "headline": "Don't wait until it's too late",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-beige",
+    "base_photo": "Hands tying a ribbon on the boxed Lounge Set Beige. Used in TEST01 F1, whose ad set is paused."
+  },
+  {
+    "id": "TEST08_08",
+    "number": 8,
+    "angle": "H - Don't wait until it's too late (holiday gifting)",
+    "ad_type": "Christmas list in a notes app",
+    "logo": "No logo",
+    "hook": "Don't wait until it's too late.",
+    "second_line": "Christmas list: Mum, Dad, Sister, Best friend ticked; Him still open",
+    "based_on": "Based on the list format (T26 C11)",
+    "products": [
+      "Milano Knitted Two-Tone Cashmere Set (Dark Mocha)"
+    ],
+    "file_916": "TEST08_08_ChristmasList_Mocha_916.jpg",
+    "file_45": "TEST08_08_ChristmasList_Mocha_45.jpg",
+    "primary_text": "Everyone on the list is done. Except him.\nDon't wait until it's too late.\nThe Two-Tone Cashmere Set: cashmere blend knit with a contrast side stripe · €280.\nFree shipping. 30-day returns.",
+    "headline": "Don't wait until it's too late",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-knitted-two-tone-cashmere-set-dark-mocha",
+    "base_photo": "Real Shopify product photo (Two-Tone Dark Mocha)."
+  },
+  {
+    "id": "TEST08_09",
+    "number": 9,
+    "angle": "H - Don't wait until it's too late (holiday gifting)",
+    "ad_type": "Two halves, Gray left and Black right, hook in a bar",
+    "logo": "Logo at the top",
+    "hook": "Don't wait until it's too late.",
+    "second_line": "Gray or Black",
+    "based_on": "new",
+    "products": [
+      "Milano Cashmere Lounge Set (Gray)",
+      "Milano Cashmere Lounge Set (Black)"
+    ],
+    "file_916": "TEST08_09_TwoHalves_GrayBlack_916.jpg",
+    "file_45": "TEST08_09_TwoHalves_GrayBlack_45.jpg",
+    "primary_text": "Don't wait until it's too late.\nGray or Black? Either way he'll wear it all winter.\nThe Milano Cashmere Lounge Set · €200.\nFree shipping. 30-day returns.",
+    "headline": "Don't wait until it's too late",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-cashmere-lounge-set-black",
+    "base_photo": "Real Shopify product photos (Lounge Set Gray and Black)."
+  },
+  {
+    "id": "TEST08_10",
+    "number": 10,
+    "angle": "H - Don't wait until it's too late (holiday gifting)",
+    "ad_type": "Close-up of knit and zip",
+    "logo": "No logo",
+    "hook": "Don't wait until it's too late.",
+    "second_line": "none",
+    "based_on": "Based on the close-up winner",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige, Gray, Navy, Black)"
+    ],
+    "file_916": "TEST08_10_CloseUp_Knit_916.jpg",
+    "file_45": "TEST08_10_CloseUp_Knit_45.jpg",
+    "primary_text": "Don't wait until it's too late.\nThe gift he'll actually wear, in four colours.\nThe Milano Cashmere Lounge Set · €200.\nFree shipping. 30-day returns.",
+    "headline": "Don't wait until it's too late",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/cashmere-lounge-sets",
+    "base_photo": "Stack of four folded Lounge Set jackets. Used in BF30 S6 (ended) and TEST06 A6 (not live)."
+  }
+]
