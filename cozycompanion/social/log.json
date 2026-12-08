@@ -855,5 +855,26 @@
   "instagram_story_id": "18115646069462590",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "gift_idea",
+  "products": [
+   "chirp-catnip-ball",
+   "beacon-led-collar-light",
+   "bloom-floral-cat-collar"
+  ],
+  "assets": [
+   "f_2026-12-08_0",
+   "f_2026-12-08_1",
+   "f_2026-12-08_2",
+   "st_2026-12-08"
+  ],
+  "instagram_media_id": "18151989367659930",
+  "instagram_story_id": "17920948332551355",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
