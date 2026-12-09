@@ -876,5 +876,22 @@
   "instagram_story_id": "17920948332551355",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "life_with",
+  "products": [
+   "lounge-plush-pet-sofa"
+  ],
+  "assets": [
+   "f_2026-12-09_0",
+   "st_2026-12-09"
+  ],
+  "instagram_media_id": "18108310817029422",
+  "instagram_story_id": "18129646609682066",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
