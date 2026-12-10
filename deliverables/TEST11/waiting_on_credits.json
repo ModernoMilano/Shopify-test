@@ -1,0 +1,55 @@
+{
+  "note": "Concepts left out because they need a new image. One image costs 2 credits. Balance: 1.22.",
+  "credits_per_image": 2,
+  "images": 5,
+  "credits_needed": 10,
+  "credits_recommended": 12,
+  "concepts": [
+    {
+      "id": "A18",
+      "angle": "A",
+      "hook": "Fewer decisions. Better dressed.",
+      "scene": "The A3 picture itself with other colours: a rail with the Lounge Set in Black, Navy and Gray",
+      "product": "Milano Cashmere Lounge Set (Black, Navy, Gray)",
+      "credits": 2
+    },
+    {
+      "id": "A19",
+      "angle": "A",
+      "hook": "Fewer decisions. Better dressed.",
+      "scene": "A rail with the four Two-Tone colours, same framing as A3",
+      "product": "Milano Knitted Two-Tone Cashmere Set",
+      "credits": 2
+    },
+    {
+      "id": "N7",
+      "angle": "N",
+      "hook": "The work-from-home uniform.",
+      "scene": "Man at a desk with a laptop at home, seen from behind, in the Lounge Set Black",
+      "product": "Milano Cashmere Lounge Set (Black)",
+      "credits": 2
+    },
+    {
+      "id": "N8",
+      "angle": "N",
+      "hook": "Errands. Coffee. Dinner. Same set.",
+      "scene": "Three-part picture of one Saturday: street, cafe counter, dinner table, same Gray set, no alcohol",
+      "product": "Milano Cashmere Lounge Set (Gray)",
+      "credits": 2
+    },
+    {
+      "id": "N9",
+      "angle": "N",
+      "hook": "One set. Not five separate pieces.",
+      "scene": "Five separate garments in a messy pile next to one neatly folded set",
+      "product": "Milano Cashmere Lounge Set (Beige)",
+      "credits": 2
+    }
+  ],
+  "not_possible": [
+    {
+      "concept": "Customer quote",
+      "reason": "The store has no customer reviews: the product pages carry no review text, rating or count. A quote would have to be invented, so it is left out until real reviews exist."
+    }
+  ]
+}

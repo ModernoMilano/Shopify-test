@@ -1,0 +1,206 @@
+[
+  {
+    "id": "TEST11_A12",
+    "angle": "A - Fewer decisions (iterations on TEST01 A3)",
+    "hook": "Fewer decisions. Better dressed.",
+    "hypothesis": "Same line as A3. Changed: the colour (Black) and a full-length figure instead of a rail.",
+    "based_on": "TEST01_A3 \"Fewer decisions. Better dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Black)"
+    ],
+    "file_916": "TEST11_A12_FewerDecisions_Black_916.jpg",
+    "file_45": "TEST11_A12_FewerDecisions_Black_45.jpg",
+    "primary_text": "One set. Top and bottom made to go together.\nPut it on and the outfit is done.\nThe Milano Cashmere Lounge Set in Black · €200.\nFree shipping. 30-day returns.",
+    "headline": "Fewer decisions. Better dressed.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/autumn-in-cashmere",
+    "base_photo": "Hotel lobby, back view. Used in TEST01 B2, which is switched off."
+  },
+  {
+    "id": "TEST11_A13",
+    "angle": "A - Fewer decisions (iterations on TEST01 A3)",
+    "hook": "Fewer decisions. Better dressed. The Milano Cashmere Lounge Set · €200 · Navy",
+    "hypothesis": "Same line as A3. Changed: the colour (Navy) and a closer view of the two pieces, with name and price.",
+    "based_on": "TEST01_A3 \"Fewer decisions. Better dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Navy)"
+    ],
+    "file_916": "TEST11_A13_FewerDecisions_Navy_916.jpg",
+    "file_45": "TEST11_A13_FewerDecisions_Navy_45.jpg",
+    "primary_text": "A top and a bottom that already match.\nNothing to put together.\nThe Milano Cashmere Lounge Set in Navy · €200.\nFree shipping. 30-day returns.",
+    "headline": "Fewer decisions. Better dressed.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/autumn-in-cashmere",
+    "base_photo": "Two store product photos (folded jacket and trousers, Navy). Not used in an ad before."
+  },
+  {
+    "id": "TEST11_A14",
+    "angle": "A - Fewer decisions (iterations on TEST01 A3)",
+    "hook": "One set. Nothing to match.",
+    "hypothesis": "Same idea as A3 with a new first line, in Gray, on a full-length figure.",
+    "based_on": "TEST01_A3 \"Fewer decisions. Better dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Gray)"
+    ],
+    "file_916": "TEST11_A14_NothingToMatch_Gray_916.jpg",
+    "file_45": "TEST11_A14_NothingToMatch_Gray_45.jpg",
+    "primary_text": "One set. Nothing to match.\nThe Milano Cashmere Lounge Set in Gray · €200.\nTop and bottom sized separately, S to 2XL.\nFree shipping. 30-day returns.",
+    "headline": "One set. Nothing to match.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/autumn-in-cashmere",
+    "base_photo": "Arcade at dusk, back view. Used in BF30 S1 (ended) and TEST02 D1 (not live)."
+  },
+  {
+    "id": "TEST11_A15",
+    "angle": "A - Fewer decisions (iterations on TEST01 A3)",
+    "hook": "Get dressed once. The Milano Cashmere Lounge Set · €200",
+    "hypothesis": "Same idea as A3 with a new first line, on the set hanging on two hangers: the closest picture to the A3 rail.",
+    "based_on": "TEST01_A3 \"Fewer decisions. Better dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)"
+    ],
+    "file_916": "TEST11_A15_GetDressedOnce_Beige_916.jpg",
+    "file_45": "TEST11_A15_GetDressedOnce_Beige_45.jpg",
+    "primary_text": "Get dressed once.\nOne set covers the whole day.\nThe Milano Cashmere Lounge Set in Beige · €200.\nFree shipping. 30-day returns.",
+    "headline": "Get dressed once.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/autumn-in-cashmere",
+    "base_photo": "Store product photo (set on hangers, Beige). Not used in an ad before."
+  },
+  {
+    "id": "TEST11_A16",
+    "angle": "A - Fewer decisions (iterations on TEST01 A3)",
+    "hook": "The outfit is already decided.",
+    "hypothesis": "Same idea as A3 with a new first line, in Navy, on a full-length figure at home.",
+    "based_on": "TEST01_A3 \"Fewer decisions. Better dressed.\"",
+    "products": [
+      "Milano Cashmere Lounge Set (Navy)"
+    ],
+    "file_916": "TEST11_A16_AlreadyDecided_Navy_916.jpg",
+    "file_45": "TEST11_A16_AlreadyDecided_Navy_45.jpg",
+    "primary_text": "The outfit is already decided.\nTop and bottom made to go together.\nThe Milano Cashmere Lounge Set in Navy · €200.\nFree shipping. 30-day returns.",
+    "headline": "The outfit is already decided.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/autumn-in-cashmere",
+    "base_photo": "Man at the window, back view. Used in TEST01 C3 and BF30 S2 (ended)."
+  },
+  {
+    "id": "TEST11_A17",
+    "angle": "A - Fewer decisions (iterations on TEST01 A3)",
+    "hook": "Fewer decisions. Better dressed. The Two-Tone Cashmere Set · €280",
+    "hypothesis": "The A3 line on the Two-Tone set, to see whether the idea carries to the second bestseller at a higher price.",
+    "based_on": "TEST01_A3 \"Fewer decisions. Better dressed.\"",
+    "products": [
+      "Milano Knitted Two-Tone Cashmere Set (Dark Mocha)"
+    ],
+    "file_916": "TEST11_A17_FewerDecisions_TwoTone_916.jpg",
+    "file_45": "TEST11_A17_FewerDecisions_TwoTone_45.jpg",
+    "primary_text": "Jacket and trousers made as one look.\nSoft cashmere blend knit with a contrast side stripe.\nThe Two-Tone Cashmere Set · €280.\nFree shipping. 30-day returns.",
+    "headline": "Fewer decisions. Better dressed.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-knitted-two-tone-cashmere-set-dark-mocha",
+    "base_photo": "Two store product photos (folded jacket and trousers, Dark Mocha). Not used in an ad before."
+  },
+  {
+    "id": "TEST11_N1",
+    "angle": "N - New angles",
+    "hook": "The work-from-home uniform. Camera on or off.",
+    "hypothesis": "Gives the set a daily job: what to wear when you work from home.",
+    "based_on": "new",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)"
+    ],
+    "file_916": "TEST11_N1_WorkFromHomeUniform_916.jpg",
+    "file_45": "TEST11_N1_WorkFromHomeUniform_45.jpg",
+    "primary_text": "The work-from-home uniform.\nLooks right on camera, feels right off it.\nThe Milano Cashmere Lounge Set · €200.\nFree shipping. 30-day returns.",
+    "headline": "The work-from-home uniform",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/autumn-in-cashmere",
+    "base_photo": "Espresso at the counter. Used in TEST01 B4 (off), TEST04 C1 (not run) and as one small tile in TEST06 K5."
+  },
+  {
+    "id": "TEST11_N2",
+    "angle": "N - New angles",
+    "hook": "One set. Not five separate pieces. The Milano Cashmere Lounge Set · €200",
+    "hypothesis": "Sells the set as a replacement for buying and matching separate pieces.",
+    "based_on": "new",
+    "products": [
+      "Milano Cashmere Lounge Set (Gray)"
+    ],
+    "file_916": "TEST11_N2_OneSetNotFive_916.jpg",
+    "file_45": "TEST11_N2_OneSetNotFive_45.jpg",
+    "primary_text": "One set instead of five separate pieces.\nOne order, one outfit, done.\nThe Milano Cashmere Lounge Set in Gray · €200.\nFree shipping. 30-day returns.",
+    "headline": "One set. Not five separate pieces.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/autumn-in-cashmere",
+    "base_photo": "Store product photo (folded jacket, Gray). Not used in an ad before."
+  },
+  {
+    "id": "TEST11_N3",
+    "angle": "N - New angles",
+    "hook": "Soft cashmere blend knit. Contrast stripe · Ribbed cuffs and hem · Two side pockets. The Two-Tone Cashmere Set · €280",
+    "hypothesis": "Shows the knit up close and states only what the product page states.",
+    "based_on": "new",
+    "products": [
+      "Milano Knitted Two-Tone Cashmere Set (Navy)"
+    ],
+    "file_916": "TEST11_N3_FabricCloseUp_TwoTone_916.jpg",
+    "file_45": "TEST11_N3_FabricCloseUp_TwoTone_45.jpg",
+    "primary_text": "Soft cashmere blend knit.\nContrast stripe, ribbed cuffs and hem, two side pockets.\nThe Two-Tone Cashmere Set · €280.\nFree shipping. 30-day returns.",
+    "headline": "Soft cashmere blend knit",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-knitted-two-tone-cashmere-set-navy",
+    "base_photo": "Store product photo (close-up of hood trim and zip, Navy). Not used in an ad before."
+  },
+  {
+    "id": "TEST11_N4",
+    "angle": "N - New angles",
+    "hook": "Errands. Coffee. Dinner. Same set.",
+    "hypothesis": "One set for the whole Saturday, without changing.",
+    "based_on": "new",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)"
+    ],
+    "file_916": "TEST11_N4_WeekendSet_916.jpg",
+    "file_45": "TEST11_N4_WeekendSet_45.jpg",
+    "primary_text": "Errands, coffee, dinner.\nSame set, no changing in between.\nThe Milano Cashmere Lounge Set · €200.\nFree shipping. 30-day returns.",
+    "headline": "Errands. Coffee. Dinner. Same set.",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/autumn-in-cashmere",
+    "base_photo": "Winter walk with a dog, back view. Used in TEST03 V5, which has not run."
+  },
+  {
+    "id": "TEST11_N5",
+    "angle": "N - New angles",
+    "hook": "Large on top. Medium below. Top and bottom sized separately, S to 2XL. The Milano Cashmere Lounge Set · €200",
+    "hypothesis": "A practical reason to choose this set: the top and the bottom are ordered in different sizes.",
+    "based_on": "new",
+    "products": [
+      "Milano Cashmere Lounge Set (Beige)"
+    ],
+    "file_916": "TEST11_N5_SizedSeparately_916.jpg",
+    "file_45": "TEST11_N5_SizedSeparately_45.jpg",
+    "primary_text": "Large on top, medium below?\nTop and bottom are sized separately, S to 2XL.\nThe Milano Cashmere Lounge Set · €200.\nFree shipping. 30-day returns.",
+    "headline": "Top and bottom sized separately",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/collections/autumn-in-cashmere",
+    "base_photo": "Two store product photos (folded jacket and trousers, Beige). Not used in an ad before."
+  },
+  {
+    "id": "TEST11_N6",
+    "angle": "N - New angles",
+    "hook": "Grey, Navy, Mocha or Black? The Two-Tone Cashmere Set · €280",
+    "hypothesis": "A choice question on all four colours of the Two-Tone set.",
+    "based_on": "new",
+    "products": [
+      "Milano Knitted Two-Tone Cashmere Set (Grey, Navy, Dark Mocha, Black)"
+    ],
+    "file_916": "TEST11_N6_FourColours_TwoTone_916.jpg",
+    "file_45": "TEST11_N6_FourColours_TwoTone_45.jpg",
+    "primary_text": "Grey, Navy, Mocha or Black?\nSoft cashmere blend knit with a contrast side stripe.\nThe Two-Tone Cashmere Set · €280.\nFree shipping. 30-day returns.",
+    "headline": "Grey, Navy, Mocha or Black?",
+    "description": "Free shipping · 30-day returns",
+    "link": "https://modernomilano.com/products/milano-knitted-two-tone-cashmere-set-dark-mocha",
+    "base_photo": "Store product photo (the four colours stacked). Not used in an ad before."
+  }
+]
