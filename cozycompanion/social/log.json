@@ -893,5 +893,22 @@
   "instagram_story_id": "18129646609682066",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "product_spotlight",
+  "products": [
+   "glance-camera-feeder"
+  ],
+  "assets": [
+   "f_2026-12-10_0",
+   "st_2026-12-10"
+  ],
+  "instagram_media_id": "18120530270008625",
+  "instagram_story_id": "17917251789486233",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
