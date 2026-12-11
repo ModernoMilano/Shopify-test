@@ -910,5 +910,22 @@
   "instagram_story_id": "17917251789486233",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "playful",
+  "products": [
+   "perch-modern-cat-tree"
+  ],
+  "assets": [
+   "f_2026-12-11_0",
+   "st_2026-12-11_v3"
+  ],
+  "instagram_media_id": "18134323693878639",
+  "instagram_story_id": "18104224868432794",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
