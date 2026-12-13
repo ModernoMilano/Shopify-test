@@ -948,5 +948,22 @@
   "instagram_story_id": "18124992121946520",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "brand_story",
+  "products": [
+   "cocoon-deep-sleep-bed"
+  ],
+  "assets": [
+   "f_2026-12-13_0",
+   "st_2026-12-13"
+  ],
+  "instagram_media_id": "18139599349677548",
+  "instagram_story_id": "18134631653512886",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
