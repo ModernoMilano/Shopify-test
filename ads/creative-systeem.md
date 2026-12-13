@@ -32,3 +32,11 @@ Doel: elke week nieuwe winnaars vinden en die in de lopende campagnes zetten, zo
 | 2026-12-13 | BACKUP 2.0: MM | CREATIVE TEST | ABO (52508421495981) gepauzeerd op verzoek eigenaar (ROAS 0,55). Account staat nu volledig uit. |
 | 2026-12-13 | Week 3 Image 1 gepauzeerd (EUR 532, ROAS 0,58). LAL: IMG 14 (Website LAL) en BATCH 3 4 (beide ad sets) gepauzeerd, budgetten -30% (70→49, 67→46,90). RT EN + RT DE ad sets weer aan (binnen EUR 240/dag RT-campagne). Challengers Week 3 Video 2, Image 2, Video 3 toegevoegd aan USA TC, DACH en EU (9 ads). |
 | 2026-12-13 | "Fewer decisions. Better dressed" (uit BACKUP 2.0, T04 A3, ROAS 2,51) als CHALLENGER met dezelfde post (1108058052394219_122126515239331982) in USA TC (120252991919130541), DACH (120252991919390541) en EU (120252991919850541). |
+
+## Notities 13 dec (voor morgen)
+- Afrekenen gaat via Peak Checkout (whop / PayPal), niet via Shopify. Shopify-sessieconversie (~0% sinds eind okt) en de landingspagina per order zijn daardoor onbruikbaar: geen storing. Omzet en orders per product in Shopify kloppen wel.
+- Meta ziet 48-63% van de orders: controleren of de Meta Conversions API in Peak Checkout aan staat (eigenaar).
+- Beste productpagina's (orders per 100 landingssessies, 30d, ruw): Lounge Gray ~12, Two-Tone Dark Mocha ~9, Lounge Beige ~3,3 (grootste volume). Kandidaten als landingspagina in de test.
+- Knitted Vest Black (DE): 803 landingssessies, bijna geen verkoop. Checken welke advertentie hiernaar linkt.
+- Black Friday-collectie krijgt nog 718 sessies: doorverwijzen naar Winter Drop/Bestsellers.
+- Morgen: creative-teststructuur bouwen + Meta-resultaat per landingspagina erbij halen.
