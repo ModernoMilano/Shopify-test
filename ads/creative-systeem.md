@@ -31,3 +31,4 @@ Doel: elke week nieuwe winnaars vinden en die in de lopende campagnes zetten, zo
 |---|---|
 | 2026-12-13 | BACKUP 2.0: MM | CREATIVE TEST | ABO (52508421495981) gepauzeerd op verzoek eigenaar (ROAS 0,55). Account staat nu volledig uit. |
 | 2026-12-13 | Week 3 Image 1 gepauzeerd (EUR 532, ROAS 0,58). LAL: IMG 14 (Website LAL) en BATCH 3 4 (beide ad sets) gepauzeerd, budgetten -30% (70→49, 67→46,90). RT EN + RT DE ad sets weer aan (binnen EUR 240/dag RT-campagne). Challengers Week 3 Video 2, Image 2, Video 3 toegevoegd aan USA TC, DACH en EU (9 ads). |
+| 2026-12-13 | "Fewer decisions. Better dressed" (uit BACKUP 2.0, T04 A3, ROAS 2,51) als CHALLENGER met dezelfde post (1108058052394219_122126515239331982) in USA TC (120252991919130541), DACH (120252991919390541) en EU (120252991919850541). |
