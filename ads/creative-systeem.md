@@ -1,0 +1,32 @@
+# Creative-systeem: winnaars vinden en doorschuiven
+
+Doel: elke week nieuwe winnaars vinden en die in de lopende campagnes zetten, zodat het account niet afhangt van 2-3 oude creatives.
+
+## 1. Testen
+- Vaste testcampagne: "Nasir | Worldwide | Creative Test CBO Campaign" (120252650691910541, EUR 70/dag), of een nieuwe testcampagne per week.
+- Elke week 6-10 nieuwe creatives, 5-7 dagen laten lopen.
+
+## 2. Regels (Meta-cijfers, laatste 7 dagen tenzij anders vermeld)
+- **Winnaar:** spend >= EUR 150, >= 3 aankopen, ROAS >= 2,2, link-CTR >= 1,5%.
+- **Kandidaat:** ROAS >= 2,2 met 2 aankopen, of >= 3 aankopen met ROAS 1,9-2,2. Nog een week laten lopen.
+- **Stoppen:** EUR 100 spend en 0 aankopen, of ROAS < 1,0 na EUR 150.
+- Meta ziet maar ~50-60% van de Shopify-orders, dus Meta-ROAS 2,2 is ruim boven break-even (MER 1,93).
+
+## 3. Doorschuiven
+- Winnaar gaat met dezelfde post (creative_id hergebruiken, sociale bewijskracht blijft) naar: USA TOP CITIES, DACH WINNERS, EU (BFCM/Winter EU ad set), UK SCALING.
+- Naamgeving: `<MARKT>_<WEEK>_<TYPE> | <naam> | CHALLENGER`. Na 7 dagen met ROAS >= 2,0 in die campagne: hernoemen naar WINNER.
+- Max 1-3 nieuwe challengers per campagne per week. Per campagne gaat de zwakste ad uit.
+
+## 4. Fatigue-alarm (per ad, 7d vs vorige 7d)
+- Link-CTR -20% of meer en frequentie (7d) > 2,5 prospecting / > 4 retargeting, of
+- CPA +40% of meer bij vergelijkbare spend.
+- Actie: volgende winnaar erin, vermoeide ad uit.
+
+## 5. Structuur
+- Niet dezelfde creative in meer dan 2-3 campagnes tegelijk.
+- Elke maandag rapport (geplande taak), wijzigingen pas na akkoord van de eigenaar.
+
+## Log
+| Datum | Actie |
+|---|---|
+| 2026-12-13 | Week 3 Image 1 gepauzeerd (EUR 532, ROAS 0,58). LAL: IMG 14 (Website LAL) en BATCH 3 4 (beide ad sets) gepauzeerd, budgetten -30% (70→49, 67→46,90). RT EN + RT DE ad sets weer aan (binnen EUR 240/dag RT-campagne). Challengers Week 3 Video 2, Image 2, Video 3 toegevoegd aan USA TC, DACH en EU (9 ads). |
