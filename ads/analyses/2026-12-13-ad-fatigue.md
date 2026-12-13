@@ -38,3 +38,12 @@ In P2 ging ~73% van ~EUR 22,6k naar drie creatives: Tracksuit_Travel_01 (EUR 9,2
 
 Campagne P2: EUR 1.321, ROAS 1,49. Kandidaten: Video 2 (124, ROAS 4,71, 3 aankopen), Image 2 (278, 2,72, 4), Video 3 (106, 3,07, 2). Image 1 kreeg EUR 532 bij ROAS 0,58.
 Winter Drop (nu gepauzeerd): EUR 1.743, ROAS 0,73.
+
+## BACKUP 2.0 (1087923977570823), 13 nov t/m 12 dec
+
+- Alles staat uit, op één campagne na: MM | CREATIVE TEST | ABO, met 5 actieve ad sets (T04, T05, T06, T09, T10) van EUR 20/dag, samen EUR 100/dag.
+- Creative test: EUR 1.671, 4 aankopen, ROAS 0,55. Enige kandidaat: T04 | A3 "Fewer decisions. Better dressed" (EUR 195, 2 aankopen, ROAS 2,51, actief). T01 | G1 "Christmas morning, already dressed": EUR 313, 2 aankopen, ROAS 1,39 (ad set uit).
+- Stopcriterium gehaald (>= EUR 100, 0 aankopen): T05 | G7 Doorbell (EUR 96), T06 | A5 price (EUR 107).
+- MM | DON'T WAIT | HOLIDAY GIFT (7-12 dec, EUR 140/dag, nu uit): EUR 870, 2 aankopen, ROAS 0,47. EUR 655 ging naar één ad (01 Studio Black).
+- EA THE LIST | INSTANT FORM (leads, uit): EUR 964. BF26 Black Friday (uit): EUR 305, 0 aankopen.
+- Structuurprobleem: 4 ads per ad set van EUR 20/dag, dus Meta geeft 1 ad bijna alles en de rest EUR 1-3 (niet getest). Veel creatives zijn kerst-specifiek en verlopen na 25 dec.
