@@ -40,3 +40,8 @@ Doel: elke week nieuwe winnaars vinden en die in de lopende campagnes zetten, zo
 - Knitted Vest Black (DE): 803 landingssessies, bijna geen verkoop. Checken welke advertentie hiernaar linkt.
 - Black Friday-collectie krijgt nog 718 sessies: doorverwijzen naar Winter Drop/Bestsellers.
 - Morgen: creative-teststructuur bouwen + Meta-resultaat per landingspagina erbij halen.
+
+## Taakverdeling (vanaf 14 dec)
+- Budgetten en de controle tegen Shopify (MER) lopen via de sessie MODERNOMILANO. Deze sessie doet alleen creatives: testen, winnaars doorschuiven, pauzeren op creative-niveau, fatigue.
+- Op 14 dec 08:05 verlaagd vanuit MODERNOMILANO: USA TC 500 → 400, DACH 240 → 192, Retargeting 240 → 192 per dag. Niet terugzetten zonder akkoord van de eigenaar.
+- Geen budgetwijzigingen of budgetvoorstellen vanuit deze sessie. Nieuwe testcampagnes of ad sets die budget vragen: eerst afstemmen met de eigenaar (budget wordt daar beheerd).
