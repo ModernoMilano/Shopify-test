@@ -965,5 +965,22 @@
   "instagram_story_id": "18134631653512886",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "care_tip",
+  "products": [
+   "puddle-suspender-dog-boots"
+  ],
+  "assets": [
+   "f_2026-12-14_0",
+   "st_2026-12-14"
+  ],
+  "instagram_media_id": "18122350343278425",
+  "instagram_story_id": "18023040032985716",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
