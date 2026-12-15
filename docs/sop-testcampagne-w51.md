@@ -8,7 +8,7 @@ Vastgelegd op 15 december 2026. Status: aangemaakt in het hoofdaccount, alles ge
 - Campagne: `MM | W51 CREATIVE TEST | CBO €300`, id 120253020487220541. Doel aankopen, €300 per dag op campagneniveau, 7 tot 10 dagen.
 - Ad set Engels: Verenigde Staten + Verenigd Koninkrijk, 11 advertenties, id 120253020488590541.
 - Ad set DACH: Duitsland + Oostenrijk, 4 advertenties, minimaal €90 per dag (30%), id 120253020489320541.
-- Doelgroep: mannen van 25 tot en met 65 jaar, hard ingesteld. Advantage+ doelgroep staat uit, zodat Meta niet naar vrouwen of jongere mannen kan uitwijken.
+- Doelgroep: mannen en vrouwen vanaf 25 jaar, hard ingesteld. Advantage+ doelgroep staat uit, zodat Meta niet naar jongeren onder 25 kan uitwijken. De leeftijdsgrens geldt voor beide geslachten, dus vrouwen van 18 tot en met 24 vallen ook af (€329 uitgaven in twee maanden).
 - Plaatsingen: Facebook feed, Stories en Reels; Instagram feed, Stories en Reels. Gelijk aan de andere campagnes in het account. Geen Audience Network, Messenger, rechterkolom of zoekresultaten.
 - Formaat: één afbeelding per advertentie. 4:5 in de feeds, 9:16 in Stories en Reels.
 - Automatische bewerkingen van Meta staan uit: muziek, animatie, tekst over het beeld, beeld uitbreiden, achtergrond genereren, helderheid en contrast, tekstvarianten, vertaling, automatische omzetting naar carrousel of collectie, catalogusproducten, sitelinks, opmerkingen onder de advertentie, en vertoning naast andere adverteerders.
@@ -26,7 +26,7 @@ Onderbouwing doelgroep (hoofdaccount, 13 oktober t/m 14 december):
 | Mannen 65+ | €5.619 | 47 | 1,81 | €120 |
 | Vrouwen, alle leeftijden | €12.051 | 83 | 1,96 | €145 |
 
-Mannen van 18 tot en met 24 zijn duidelijk de zwakste groep. Vrouwen zitten over het hele account op een vergelijkbare ROAS als mannen, met 18% hogere kosten per aankoop; dit zijn cijfers over alle advertenties samen.
+Mannen van 18 tot en met 24 zijn duidelijk de zwakste groep. Vrouwen zitten over het hele account op een vergelijkbare ROAS als mannen, met 18% hogere kosten per aankoop; dit zijn cijfers over alle advertenties samen. Besluit 15 december: vrouwen gaan mee in de test. Bij de conclusie de uitslag ook per geslacht en leeftijd bekijken.
 
 ## 2. Bestemmingen
 
