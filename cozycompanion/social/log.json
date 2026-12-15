@@ -982,5 +982,22 @@
   "instagram_story_id": "18023040032985716",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "product_spotlight",
+  "products": [
+   "ascend-acacia-pet-stairs-ramp"
+  ],
+  "assets": [
+   "f_2026-12-15_0",
+   "st_2026-12-15"
+  ],
+  "instagram_media_id": "17955689775351257",
+  "instagram_story_id": "18112990229312159",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
