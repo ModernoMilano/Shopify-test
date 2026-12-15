@@ -1,15 +1,32 @@
 # SOP testcampagne W51
 
-Vastgelegd op 15 december 2026. Status: plan, nog niets aangemaakt in Meta.
+Vastgelegd op 15 december 2026. Status: aangemaakt in het hoofdaccount, alles gepauzeerd.
 
 ## 1. Opzet
 
-- Account: hoofdaccount, als aparte campagne naast de lopende campagnes.
-- Doel: aankopen, budget op campagneniveau, €300 per dag, 7 tot 10 dagen.
-- Ad set Engels: Verenigde Staten + Verenigd Koninkrijk, 11 advertenties.
-- Ad set DACH: Duitsland + Oostenrijk, 4 advertenties, minimaal 30% van het budget.
-- Breed publiek, automatische plaatsingen, alleen visuele touch-ups aan, geen related media.
-- Per advertentie twee formaten: 4:5 voor de feed en 9:16 voor Stories en Reels.
+- Account: hoofdaccount (1429115185245447), aparte campagne naast de lopende campagnes.
+- Campagne: `MM | W51 CREATIVE TEST | CBO €300`, id 120253020487220541. Doel aankopen, €300 per dag op campagneniveau, 7 tot 10 dagen.
+- Ad set Engels: Verenigde Staten + Verenigd Koninkrijk, 11 advertenties, id 120253020488590541.
+- Ad set DACH: Duitsland + Oostenrijk, 4 advertenties, minimaal €90 per dag (30%), id 120253020489320541.
+- Doelgroep: mannen van 25 tot en met 65 jaar, hard ingesteld. Advantage+ doelgroep staat uit, zodat Meta niet naar vrouwen of jongere mannen kan uitwijken.
+- Plaatsingen: Facebook feed, Stories en Reels; Instagram feed, Stories en Reels. Gelijk aan de andere campagnes in het account. Geen Audience Network, Messenger, rechterkolom of zoekresultaten.
+- Formaat: één afbeelding per advertentie. 4:5 in de feeds, 9:16 in Stories en Reels.
+- Automatische bewerkingen van Meta staan uit: muziek, animatie, tekst over het beeld, beeld uitbreiden, achtergrond genereren, helderheid en contrast, tekstvarianten, vertaling, automatische omzetting naar carrousel of collectie, catalogusproducten, sitelinks, opmerkingen onder de advertentie, en vertoning naast andere adverteerders.
+- Pixel 887729633860515, gebeurtenis aankoop. UTM: `utm_campaign=w51_creative_test`, `utm_content=<advertentienaam>`.
+
+Onderbouwing doelgroep (hoofdaccount, 13 oktober t/m 14 december):
+
+| Groep | Uitgegeven | Aankopen | ROAS | Per aankoop |
+|---|---|---|---|---|
+| Mannen 18-24 | €6.113 | 55 | 1,52 | €111 |
+| Mannen 25-34 | €19.046 | 161 | 2,09 | €118 |
+| Mannen 35-44 | €17.490 | 140 | 1,99 | €125 |
+| Mannen 45-54 | €12.599 | 105 | 2,03 | €120 |
+| Mannen 55-64 | €11.045 | 79 | 1,74 | €140 |
+| Mannen 65+ | €5.619 | 47 | 1,81 | €120 |
+| Vrouwen, alle leeftijden | €12.051 | 83 | 1,96 | €145 |
+
+Mannen van 18 tot en met 24 zijn duidelijk de zwakste groep. Vrouwen zitten over het hele account op een vergelijkbare ROAS als mannen, met 18% hogere kosten per aankoop; dit zijn cijfers over alle advertenties samen.
 
 ## 2. Bestemmingen
 
