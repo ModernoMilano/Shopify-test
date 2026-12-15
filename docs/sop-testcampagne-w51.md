@@ -1,13 +1,14 @@
 # SOP testcampagne W51
 
-Vastgelegd op 15 december 2026. Status: aangemaakt in het hoofdaccount, alles gepauzeerd.
+Vastgelegd op 15 december 2026. Status: campagne, ad sets en advertenties staan aan; de ad sets starten op 16 december 2026 om 00:00 Nederlandse tijd. Dag 1 van de test is 16 december.
 
 ## 1. Opzet
 
 - Account: hoofdaccount (1429115185245447), aparte campagne naast de lopende campagnes.
 - Campagne: `MM | W51 CREATIVE TEST | CBO €300`, id 120253020487220541. Doel aankopen, €300 per dag op campagneniveau, 7 tot 10 dagen.
-- Ad set Engels: Verenigde Staten + Verenigd Koninkrijk, 11 advertenties, id 120253020488590541.
-- Ad set DACH: Duitsland + Oostenrijk, 4 advertenties, minimaal €90 per dag (30%), id 120253020489320541.
+- Ad set Engels: Verenigde Staten + Verenigd Koninkrijk, 11 advertenties, id 120253022189610541.
+- Ad set DACH: Duitsland + Oostenrijk, 4 advertenties, minimaal €90 per dag (30%), id 120253022189910541. Het minimum is via de koppeling ingesteld met de waarde 90; Meta weigerde 9000 als hoger dan het campagnebudget, wat erop wijst dat de waarde in hele euro's wordt gelezen. Het bedrag is niet terug te lezen via de koppeling: in Ads Manager controleren dat er €90 staat.
+- Vervangen ad sets: 120253020488590541 en 120253020489320541 (naam begint met `ZZ OUD`). Meta laat de starttijd van een bestaande ad set niet aanpassen, daarom zijn de ad sets opnieuw aangemaakt met een geplande start. De oude ad sets en hun 15 advertenties blijven gepauzeerd en mogen niet aan.
 - Doelgroep: mannen en vrouwen vanaf 25 jaar, hard ingesteld. Advantage+ doelgroep staat uit, zodat Meta niet naar jongeren onder 25 kan uitwijken. De leeftijdsgrens geldt voor beide geslachten, dus vrouwen van 18 tot en met 24 vallen ook af (€329 uitgaven in twee maanden).
 - Plaatsingen: Facebook feed, Stories en Reels; Instagram feed, Stories en Reels. Gelijk aan de andere campagnes in het account. Geen Audience Network, Messenger, rechterkolom of zoekresultaten.
 - Formaat: één afbeelding per advertentie. 4:5 in de feeds, 9:16 in Stories en Reels.
