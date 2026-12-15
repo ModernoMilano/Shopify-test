@@ -1,0 +1,389 @@
+{
+ "round": "W51 test round 1",
+ "made": "2026-12-15",
+ "notes": [
+  "No reference ads were attached; the work follows the brief text only.",
+  "C06 and C07 are the static fallbacks named in the brief; no video was generated.",
+  "C13 is on hold until the owner confirms the claim and supplies the landing page.",
+  "German copy is used as written in the brief and still needs a native proofread.",
+  "All on-body images were generated at 4K and checked against the store photos; C05 and C08 use the store photos themselves."
+ ],
+ "garment_deviations": [
+  {
+   "codes": [
+    "C03",
+    "C16",
+    "C09 card 4"
+   ],
+   "product": "Milano Cashmere Lounge Set (Gray)",
+   "note": "Cut, stand collar, zip, cuffs, centre seam and drawstring match. The heathered gray knit looks a little cloudier than on the flat site photo when zoomed in. One correction attempt did not improve it, so the first version is kept. Not visible at feed size; owner to judge."
+  }
+ ],
+ "ads": [
+  {
+   "code": "C01",
+   "name": "W51_ITER_C01_TRAVEL_IMG_US-EN_v1",
+   "format_delivered": "static",
+   "market": "US, also UK (English)",
+   "product": "Milano Cashmere Lounge Set (Beige)",
+   "text_in_image": "One set for the whole trip.",
+   "primary_text": "One set for the flight, the hotel and the morning after. The Milano Cashmere Lounge Set in beige. Free worldwide shipping, 30-day returns.",
+   "headline": "One set for the whole trip",
+   "cta": "Shop now",
+   "landing_page": "https://modernomilano.com/products/milano-cashmere-lounge-set-beige",
+   "files": [
+    "W51_ITER_C01_TRAVEL_IMG_US-EN_v1_4x5.jpg",
+    "W51_ITER_C01_TRAVEL_IMG_US-EN_v1_9x16.jpg"
+   ],
+   "self_check": "Back view at a hotel entrance with a plain carry-on. Stand collar, zip jacket and plain beige knit match the site photo; text as briefed; no price."
+  },
+  {
+   "code": "C02",
+   "name": "W51_NEW_C02_TRAVEL_IMG_US-EN_v1",
+   "format_delivered": "static",
+   "market": "US, also UK (English)",
+   "product": "Milano Knitted Two-Tone Cashmere Set (Dark Mocha)",
+   "text_in_image": "Pack this and you've packed for the weekend.",
+   "primary_text": "The Milano Knitted Two-Tone Cashmere Set in dark mocha. A contrast-stripe knitted jacket and matching drawstring bottom in a soft cashmere blend. Free worldwide shipping.",
+   "headline": "The set you travel in",
+   "cta": "Shop now",
+   "landing_page": "https://modernomilano.com/products/milano-knitted-two-tone-cashmere-set-dark-mocha",
+   "files": [
+    "W51_NEW_C02_TRAVEL_IMG_US-EN_v1_4x5.jpg",
+    "W51_NEW_C02_TRAVEL_IMG_US-EN_v1_9x16.jpg"
+   ],
+   "self_check": "Airport lounge, plain tan weekend bag, face cropped. Cream sleeve band with two thin stripes, cream-lined hood without cords, side stripes and drawstring match the site photo."
+  },
+  {
+   "code": "C03",
+   "name": "W51_NEW_C03_TRAVEL_IMG_US-EN_v1",
+   "format_delivered": "static",
+   "market": "US, also UK (English)",
+   "product": "Milano Cashmere Lounge Set (Gray)",
+   "text_in_image": "Dressed for the trip, not just the flight.",
+   "primary_text": "The Milano Cashmere Lounge Set in gray. A matching top and bottom, sized separately so both fit. Free worldwide shipping, 30-day returns.",
+   "headline": "Travel in the Lounge Set",
+   "cta": "Shop now",
+   "landing_page": "https://modernomilano.com/products/milano-cashmere-lounge-set-gray",
+   "files": [
+    "W51_NEW_C03_TRAVEL_IMG_US-EN_v1_4x5.jpg",
+    "W51_NEW_C03_TRAVEL_IMG_US-EN_v1_9x16.jpg"
+   ],
+   "self_check": "Stepping out of an unbranded dark car, face cropped. Gray zip jacket, stand collar, centre seam on the trousers match the site photo; no fabric claim."
+  },
+  {
+   "code": "C04",
+   "name": "W51_NEW_C04_PRODUCT_IMG_US-EN_v1",
+   "format_delivered": "static",
+   "market": "US, also UK (English)",
+   "product": "Milano Knitted Two-Tone Cashmere Set (Dark Mocha)",
+   "text_in_image": "The Knitted Two-Tone Cashmere Set",
+   "primary_text": "The Milano Knitted Two-Tone Cashmere Set in dark mocha. A contrast-stripe knitted jacket with a matching drawstring bottom, in a soft cashmere blend. Free worldwide shipping, 30-day returns.",
+   "headline": "The Knitted Two-Tone Cashmere Set",
+   "cta": "Shop now",
+   "landing_page": "https://modernomilano.com/products/milano-knitted-two-tone-cashmere-set-dark-mocha",
+   "files": [
+    "W51_NEW_C04_PRODUCT_IMG_US-EN_v1_4x5.jpg",
+    "W51_NEW_C04_PRODUCT_IMG_US-EN_v1_9x16.jpg"
+   ],
+   "self_check": "Studio, chin to knee, warm neutral background. Stripes, hood lining, drawstring and pocket match the site photo."
+  },
+  {
+   "code": "C05",
+   "name": "W51_NEW_C05_PRODUCT_IMG_US-EN_v1",
+   "format_delivered": "static",
+   "market": "US, also UK (English)",
+   "product": "Milano Cashmere Lounge Set (Gray)",
+   "text_in_image": "The Milano Cashmere Lounge Set",
+   "primary_text": "The Milano Cashmere Lounge Set in gray. A matching top and bottom, sized separately so both fit. Free worldwide shipping, 30-day returns.",
+   "headline": "The Milano Cashmere Lounge Set",
+   "cta": "Shop now",
+   "landing_page": "https://modernomilano.com/products/milano-cashmere-lounge-set-gray",
+   "files": [
+    "W51_NEW_C05_PRODUCT_IMG_US-EN_v1_4x5.jpg",
+    "W51_NEW_C05_PRODUCT_IMG_US-EN_v1_9x16.jpg"
+   ],
+   "self_check": "The real site photo of the set, no person, on a warm beige ground. Garment is the store image itself, so identical by definition."
+  },
+  {
+   "code": "C06",
+   "name": "W51_NEW_C06_MOTION_FALLBACK_US-EN_v1",
+   "format_delivered": "fallback (static in place of video)",
+   "market": "US, also UK (English)",
+   "product": "Milano Knitted Two-Tone Cashmere Set (Dark Mocha)",
+   "text_in_image": "The Milano Knitted Two-Tone Cashmere Set",
+   "primary_text": "Knitwear for city days and long weekends. The Milano Knitted Two-Tone Cashmere Set in dark mocha. Free worldwide shipping, 30-day returns.",
+   "headline": "Knitwear for long weekends",
+   "cta": "Shop now",
+   "landing_page": "https://modernomilano.com/products/milano-knitted-two-tone-cashmere-set-dark-mocha",
+   "files": [
+    "W51_NEW_C06_MOTION_FALLBACK_US-EN_v1_4x5.jpg",
+    "W51_NEW_C06_MOTION_FALLBACK_US-EN_v1_9x16.jpg"
+   ],
+   "self_check": "No video made; this is the briefed fallback, one still of the walk on a stone street, with the end-card line. Stripes and drawstring match the site photo."
+  },
+  {
+   "code": "C07",
+   "name": "W51_ITER_C07_LOUNGE_FALLBACK_US-EN_v1",
+   "format_delivered": "fallback (static in place of video)",
+   "market": "US, also UK (English)",
+   "product": "Milano Cashmere Lounge Set (Beige)",
+   "text_in_image": "Home. Then out the door.",
+   "primary_text": "Comfortable enough for the sofa, put together enough to leave the house in. The Milano Cashmere Lounge Set in beige, top and bottom sized separately.",
+   "headline": "The Milano Cashmere Lounge Set",
+   "cta": "Shop now",
+   "landing_page": "https://modernomilano.com/products/milano-cashmere-lounge-set-beige",
+   "files": [
+    "W51_ITER_C07_LOUNGE_FALLBACK_US-EN_v1_4x5.jpg",
+    "W51_ITER_C07_LOUNGE_FALLBACK_US-EN_v1_9x16.jpg"
+   ],
+   "self_check": "No video made; this is the briefed fallback, two panels: sofa with a cup, then the front door with keys. Plain beige set without stripes in both panels."
+  },
+  {
+   "code": "C08",
+   "name": "W51_NEW_C08_COLOURS_IMG_US-EN_v1",
+   "format_delivered": "static",
+   "market": "US, also UK (English)",
+   "product": "Milano Cashmere Lounge Set (Beige, Gray, Navy, Black)",
+   "text_in_image": "One set. Four colours.",
+   "primary_text": "One set, four colours: beige, gray, navy and black. Top and bottom sized separately. Free worldwide shipping.",
+   "headline": "One set. Four colours.",
+   "cta": "Shop now",
+   "landing_page": "https://modernomilano.com/collections/cashmere",
+   "files": [
+    "W51_NEW_C08_COLOURS_IMG_US-EN_v1_4x5.jpg",
+    "W51_NEW_C08_COLOURS_IMG_US-EN_v1_9x16.jpg"
+   ],
+   "self_check": "Four real site photos in a grid, no person. Garments are the store images themselves."
+  },
+  {
+   "code": "C09",
+   "name": "W51_NEW_C09_TOP4_CAR_US-EN_v1",
+   "format_delivered": "carousel (4 cards)",
+   "market": "US, also UK (English)",
+   "product": "Lounge Beige, Two-Tone Dark Mocha, Lounge Black, Lounge Gray",
+   "text_in_image": "Card 1: Our four most-bought sets. Cards 2-4: product name and colour.",
+   "primary_text": "Our four most-bought sets, all with top and bottom sized separately. Free worldwide shipping, 30-day returns.",
+   "headline": null,
+   "cta": "Shop now",
+   "landing_page": "https://modernomilano.com/products/milano-cashmere-lounge-set-beige",
+   "files": [
+    "W51_NEW_C09_TOP4_CAR_US-EN_v1_card1_1x1.jpg",
+    "W51_NEW_C09_TOP4_CAR_US-EN_v1_card2_1x1.jpg",
+    "W51_NEW_C09_TOP4_CAR_US-EN_v1_card3_1x1.jpg",
+    "W51_NEW_C09_TOP4_CAR_US-EN_v1_card4_1x1.jpg"
+   ],
+   "self_check": "Four studio cards in the same pose, each linking to its own product page. \"Most-bought\" rests on the owner's sales table. Each garment matches its site photo.",
+   "cards": [
+    {
+     "file": "W51_NEW_C09_TOP4_CAR_US-EN_v1_card1_1x1.jpg",
+     "headline": "Lounge Set, Beige",
+     "landing_page": "https://modernomilano.com/products/milano-cashmere-lounge-set-beige"
+    },
+    {
+     "file": "W51_NEW_C09_TOP4_CAR_US-EN_v1_card2_1x1.jpg",
+     "headline": "Two-Tone Set, Dark Mocha",
+     "landing_page": "https://modernomilano.com/products/milano-knitted-two-tone-cashmere-set-dark-mocha"
+    },
+    {
+     "file": "W51_NEW_C09_TOP4_CAR_US-EN_v1_card3_1x1.jpg",
+     "headline": "Lounge Set, Black",
+     "landing_page": "https://modernomilano.com/products/milano-cashmere-lounge-set-black"
+    },
+    {
+     "file": "W51_NEW_C09_TOP4_CAR_US-EN_v1_card4_1x1.jpg",
+     "headline": "Lounge Set, Gray",
+     "landing_page": "https://modernomilano.com/products/milano-cashmere-lounge-set-gray"
+    }
+   ]
+  },
+  {
+   "code": "C10",
+   "name": "W51_NEW_C10_FIT_IMG_US-EN_v1",
+   "format_delivered": "static",
+   "market": "US, also UK (English)",
+   "product": "Milano Cashmere Lounge Set (Black)",
+   "text_in_image": "Top: L. Bottom: M. Both fit. (labels: Top: L / Bottom: M)",
+   "primary_text": "Most sets come in one size for both halves. This one doesn't. Choose top and bottom separately, from S to 2XL. The Milano Cashmere Lounge Set in black.",
+   "headline": "Size top and bottom separately",
+   "cta": "Shop now",
+   "landing_page": "https://modernomilano.com/products/milano-cashmere-lounge-set-black",
+   "files": [
+    "W51_NEW_C10_FIT_IMG_US-EN_v1_4x5.jpg",
+    "W51_NEW_C10_FIT_IMG_US-EN_v1_9x16.jpg"
+   ],
+   "self_check": "Studio on a light ground with two thin label lines. Sizes S to 2XL checked on the product page. Black zip jacket and trousers match the site photo."
+  },
+  {
+   "code": "C11",
+   "name": "W51_ITER_C11_DECISIONS_IMG_US-EN_v1",
+   "format_delivered": "static",
+   "market": "US, also UK (English)",
+   "product": "Milano Knitted Two-Tone Cashmere Set (Black)",
+   "text_in_image": "Fewer decisions. Better dressed.",
+   "primary_text": "One set, already matched. The Milano Knitted Two-Tone Cashmere Set in black, top and bottom sized separately. 30-day returns.",
+   "headline": "Fewer decisions. Better dressed.",
+   "cta": "Shop now",
+   "landing_page": "https://modernomilano.com/products/milano-knitted-two-tone-cashmere-set-black",
+   "files": [
+    "W51_ITER_C11_DECISIONS_IMG_US-EN_v1_4x5.jpg",
+    "W51_ITER_C11_DECISIONS_IMG_US-EN_v1_9x16.jpg"
+   ],
+   "self_check": "Side view, adjusting a cuff. Black knit with cream sleeve band, two thin stripes and side stripes matches the site photo."
+  },
+  {
+   "code": "C12",
+   "name": "W51_NEW_C12_COMFORT_IMG_US-EN_v1",
+   "format_delivered": "static",
+   "market": "US, also UK (English)",
+   "product": "Milano Cashmere Lounge Set (Beige)",
+   "text_in_image": "Same sofa. Same Sunday.",
+   "primary_text": "Feels like loungewear, looks like you made an effort. The Milano Cashmere Lounge Set in beige, top and bottom sized separately.",
+   "headline": "Same comfort. Better dressed.",
+   "cta": "Shop now",
+   "landing_page": "https://modernomilano.com/products/milano-cashmere-lounge-set-beige",
+   "files": [
+    "W51_NEW_C12_COMFORT_IMG_US-EN_v1_4x5.jpg",
+    "W51_NEW_C12_COMFORT_IMG_US-EN_v1_9x16.jpg"
+   ],
+   "self_check": "Split image, same man, same sofa: worn grey joggers and T-shirt left, the beige set right. The left side shows no product of ours; the right matches the site photo."
+  },
+  {
+   "code": "C13",
+   "name": "W51_NEW_C13_SALE_IMG_US-EN_v1",
+   "format_delivered": "static (text only) - ON HOLD",
+   "market": "US, also UK (English)",
+   "product": "none (text only)",
+   "text_in_image": "Winter Sale: up to 50% off selected styles",
+   "primary_text": "Winter Sale: up to 50% off selected styles. Free worldwide shipping on every order, 30-day returns.",
+   "headline": "Winter Sale: up to 50% off",
+   "cta": "Shop now",
+   "landing_page": "TO BE SUPPLIED BY OWNER",
+   "files": [
+    "W51_NEW_C13_SALE_IMG_US-EN_v1_4x5.jpg",
+    "W51_NEW_C13_SALE_IMG_US-EN_v1_9x16.jpg"
+   ],
+   "self_check": "Text only, exact wording. Do not publish until the owner confirms the claim and the landing page. Today 9 of 379 products show 50% or more against the crossed-out price.",
+   "publish": "hold until the owner confirms the claim and supplies the landing page"
+  },
+  {
+   "code": "C14",
+   "name": "W51_ITER_C14_TRAVEL_IMG_DACH-DE_v1",
+   "format_delivered": "static",
+   "market": "DACH (German)",
+   "product": "Milano Cashmere Lounge Set (Beige)",
+   "text_in_image": "Ein Set für die ganze Reise.",
+   "primary_text": "Das Milano Cashmere Lounge Set in Beige. Oberteil und Hose passend, in getrennten Größen wählbar. Kostenloser Versand weltweit, 30 Tage Rückgabe.",
+   "headline": "Ein Set für die ganze Reise",
+   "cta": "Jetzt einkaufen",
+   "landing_page": "https://modernomilano.com/de/products/milano-cashmere-lounge-set-beige",
+   "files": [
+    "W51_ITER_C14_TRAVEL_IMG_DACH-DE_v1_4x5.jpg",
+    "W51_ITER_C14_TRAVEL_IMG_DACH-DE_v1_9x16.jpg"
+   ],
+   "self_check": "Back view on a train platform with a plain brown bag; the train carries no lettering. Plain beige set matches the site photo."
+  },
+  {
+   "code": "C15",
+   "name": "W51_NEW_C15_FACTS_IMG_DACH-DE_v1",
+   "format_delivered": "static",
+   "market": "DACH (German)",
+   "product": "Milano Cashmere Lounge Set (Beige)",
+   "text_in_image": "Oberteil und Hose einzeln wählbar / Kostenloser Versand / 30 Tage Rückgabe",
+   "primary_text": "Das Milano Cashmere Lounge Set in Beige. Oberteil und Hose in getrennten Größen, damit beides sitzt. Kostenloser Versand weltweit, 30 Tage Rückgabe.",
+   "headline": "Das Milano Cashmere Lounge Set",
+   "cta": "Jetzt einkaufen",
+   "landing_page": "https://modernomilano.com/de/products/milano-cashmere-lounge-set-beige",
+   "files": [
+    "W51_NEW_C15_FACTS_IMG_DACH-DE_v1_4x5.jpg",
+    "W51_NEW_C15_FACTS_IMG_DACH-DE_v1_9x16.jpg"
+   ],
+   "self_check": "Light interior, three fact lines as briefed, face cropped. Plain beige set matches the site photo."
+  },
+  {
+   "code": "C16",
+   "name": "W51_NEW_C16_PRODUCT_IMG_DACH-DE_v1",
+   "format_delivered": "static",
+   "market": "DACH (German)",
+   "product": "Milano Cashmere Lounge Set (Gray)",
+   "text_in_image": "Das Milano Cashmere Lounge Set",
+   "primary_text": "Das Milano Cashmere Lounge Set in Grau. Oberteil und Hose passend, Größen einzeln wählbar. Kostenloser Versand weltweit, 30 Tage Rückgabe.",
+   "headline": "Das Milano Cashmere Lounge Set",
+   "cta": "Jetzt einkaufen",
+   "landing_page": "https://modernomilano.com/de/products/milano-cashmere-lounge-set-gray",
+   "files": [
+    "W51_NEW_C16_PRODUCT_IMG_DACH-DE_v1_4x5.jpg",
+    "W51_NEW_C16_PRODUCT_IMG_DACH-DE_v1_9x16.jpg"
+   ],
+   "self_check": "Studio, hands in pockets, warm background. Gray set matches the site photo in cut, collar, zip and seam; the heathered knit reads a little cloudier than on the flat photo at full zoom (see deviations)."
+  },
+  {
+   "code": "C17",
+   "name": "W51_NEW_C17_PRODUCT_IMG_DACH-DE_v1",
+   "format_delivered": "static",
+   "market": "DACH (German)",
+   "product": "Milano Knitted Two-Tone Cashmere Set (Dark Mocha)",
+   "text_in_image": "Das Milano Knitted Two-Tone Cashmere Set",
+   "primary_text": "Das Milano Knitted Two-Tone Cashmere Set in Dark Mocha. Strickjacke mit Kontraststreifen und passende Hose aus weichem Cashmere-Mix. Kostenloser Versand weltweit.",
+   "headline": "Das Knitted Two-Tone Cashmere Set",
+   "cta": "Jetzt einkaufen",
+   "landing_page": "https://modernomilano.com/de/products/milano-knitted-two-tone-cashmere-set-dark-mocha",
+   "files": [
+    "W51_NEW_C17_PRODUCT_IMG_DACH-DE_v1_4x5.jpg",
+    "W51_NEW_C17_PRODUCT_IMG_DACH-DE_v1_9x16.jpg"
+   ],
+   "self_check": "Three-quarter view in the studio. Sleeve band, stripes, hood lining and side stripes match the site photo."
+  },
+  {
+   "code": "C18",
+   "name": "W51_NEW_C18_PRICE_IMG_DACH-DE_v1",
+   "format_delivered": "static",
+   "market": "DACH (German)",
+   "product": "Milano Knitted Cashmere Set (Champagne)",
+   "text_in_image": "Nicht billig. Aus gutem Grund. / Strick aus weichem Cashmere-Mix / Oberteil und Hose passen zusammen / 30 Tage Rückgabe",
+   "primary_text": "Das Milano Knitted Cashmere Set in Champagne. Strickoberteil und passende Hose mit Kordelzug aus weichem Cashmere-Mix. 30 Tage Rückgabe, falls es nicht passt.",
+   "headline": "Nicht billig. Aus gutem Grund.",
+   "cta": "Jetzt einkaufen",
+   "landing_page": "https://modernomilano.com/de/products/milano-knitted-cashmere-set-champagne",
+   "files": [
+    "W51_NEW_C18_PRICE_IMG_DACH-DE_v1_4x5.jpg",
+    "W51_NEW_C18_PRICE_IMG_DACH-DE_v1_9x16.jpg"
+   ],
+   "self_check": "Close crop on the knit, hood, zip and pocket. Remade once: the first version had a blotchy knit and a covered zip. This one matches the site photo in colour, knit, metal zip and hood without cords; no price in the image."
+  },
+  {
+   "code": "C19",
+   "name": "W51_NEW_C19_PRODUCT_IMG_DACH-DE_v1",
+   "format_delivered": "static",
+   "market": "DACH (German)",
+   "product": "Milano Cashmere Morbido Relaxed Set (Grey)",
+   "text_in_image": "Das Morbido Relaxed Set",
+   "primary_text": "Das Milano Cashmere Morbido Relaxed Set in Grau. Kapuzenjacke mit Reißverschluss und passende Hose aus weichem Cashmere-Mix, locker geschnitten. Kostenloser Versand weltweit.",
+   "headline": "Das Morbido Relaxed Set",
+   "cta": "Jetzt einkaufen",
+   "landing_page": "https://modernomilano.com/de/products/milano-cashmere-morbido-relaxed-set-grey",
+   "files": [
+    "W51_NEW_C19_PRODUCT_IMG_DACH-DE_v1_4x5.jpg",
+    "W51_NEW_C19_PRODUCT_IMG_DACH-DE_v1_9x16.jpg"
+   ],
+   "self_check": "Stone street, face cropped. Hooded zip jacket with drawcords and relaxed straight trousers match the site photos."
+  },
+  {
+   "code": "C20",
+   "name": "W51_NEW_C20_TRAVEL_IMG_DACH-DE_v1",
+   "format_delivered": "static",
+   "market": "DACH (German)",
+   "product": "Milano Cashmere Lounge Set (Black)",
+   "text_in_image": "Eingecheckt. Gut angezogen.",
+   "primary_text": "Das Milano Cashmere Lounge Set in Schwarz. Bequem für die Reise, ordentlich genug für die Hotelbar. Oberteil und Hose in getrennten Größen wählbar.",
+   "headline": "Das Lounge Set in Schwarz",
+   "cta": "Jetzt einkaufen",
+   "landing_page": "https://modernomilano.com/de/products/milano-cashmere-lounge-set-black",
+   "files": [
+    "W51_NEW_C20_TRAVEL_IMG_DACH-DE_v1_4x5.jpg",
+    "W51_NEW_C20_TRAVEL_IMG_DACH-DE_v1_9x16.jpg"
+   ],
+   "self_check": "Hotel reception in the evening, seen from behind, plain black suitcase. Black set matches the site photo (which is the only photo on that page)."
+  }
+ ]
+}
