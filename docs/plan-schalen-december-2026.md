@@ -51,6 +51,16 @@ Totaal budget gaat niet omhoog; er wordt alleen verschoven.
 
 Netto effect van stap 1 tot en met 3: ongeveer €167 per dag minder uitgaven.
 
+Uitgevoerd op 16 december 2026, op de werkelijke dagbudgetten (de bedragen hierboven zijn gemiddelde uitgaven per dag, die lagen hoger dan het ingestelde budget):
+
+| Campagne | Dagbudget was | Dagbudget nu |
+|---|---|---|
+| Retargeting (120251757398300541) | €192 | €96 |
+| DACH winners (120252621678590541) | €192 | €134 |
+| VK scaling (120250178281330541) | €84 | €101 |
+
+Samen €137 per dag minder budget. Eerstvolgende beoordeling van de VK-campagne: 19 december.
+
 ## 4. Fase 2: vanaf 26 december, opschalen
 
 Start zodra een van beide waar is:
