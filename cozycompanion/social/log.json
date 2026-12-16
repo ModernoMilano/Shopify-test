@@ -999,5 +999,22 @@
   "instagram_story_id": "18112990229312159",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "life_with",
+  "products": [
+   "ride-sherpa-car-booster-seat"
+  ],
+  "assets": [
+   "cozycompanion-f_2026-12-16_0.jpg",
+   "cozycompanion-st_2026-12-16.jpg"
+  ],
+  "instagram_media_id": "18032916089863517",
+  "instagram_story_id": "18151579132587880",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
