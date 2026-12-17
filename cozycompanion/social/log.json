@@ -1016,5 +1016,22 @@
   "instagram_story_id": "18151579132587880",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "gift_idea",
+  "products": [
+   "digital-gift-card"
+  ],
+  "assets": [
+   "cozycompanion-f_2026-12-17_0_gc.jpg",
+   "cozycompanion-st_2026-12-17_v2.jpg"
+  ],
+  "instagram_media_id": "18106758206669832",
+  "instagram_story_id": "18149827441609159",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
