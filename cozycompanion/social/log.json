@@ -1033,5 +1033,23 @@
   "instagram_story_id": "18149827441609159",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "playful",
+  "products": [
+   "plume-feather-teaser-wand"
+  ],
+  "assets": [
+   "cozycompanion-r_2026-12-18_v1_ig.mp4",
+   "cozycompanion-st_2026-12-18_v2.jpg",
+   "cozycompanion-f_2026-12-18_0.jpg"
+  ],
+  "instagram_media_id": "18118190440867266",
+  "instagram_story_id": "17914978158605144",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
