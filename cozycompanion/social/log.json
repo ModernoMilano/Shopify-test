@@ -1051,5 +1051,26 @@
   "instagram_story_id": "17914978158605144",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "collection_carousel",
+  "products": [
+   "nook-self-warming-pet-mat",
+   "nestle-heated-pet-pad",
+   "billow-memory-foam-bolster-bed"
+  ],
+  "assets": [
+   "cozycompanion-f_2026-12-19_0.jpg",
+   "cozycompanion-f_2026-12-19_1.jpg",
+   "cozycompanion-f_2026-12-19_2.jpg",
+   "cozycompanion-st_2026-12-19.jpg"
+  ],
+  "instagram_media_id": "18104735015672162",
+  "instagram_story_id": "18110393609568847",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
