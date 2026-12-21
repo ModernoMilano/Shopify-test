@@ -1089,5 +1089,22 @@
   "instagram_story_id": "18150677218596682",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "product_spotlight",
+  "products": [
+   "billow-memory-foam-bolster-bed"
+  ],
+  "assets": [
+   "cozycompanion-f_2026-12-21_0.jpg",
+   "cozycompanion-st_2026-12-21.jpg"
+  ],
+  "instagram_media_id": "17939107080184484",
+  "instagram_story_id": "17995223874093491",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
