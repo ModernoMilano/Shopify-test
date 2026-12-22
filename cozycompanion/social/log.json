@@ -1106,5 +1106,22 @@
   "instagram_story_id": "17995223874093491",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "care_tip",
+  "products": [
+   "burrow-plush-pet-bed"
+  ],
+  "assets": [
+   "cozycompanion-f_2026-12-22_0.jpg",
+   "cozycompanion-st_2026-12-22_v2.jpg"
+  ],
+  "instagram_media_id": "18118697012165932",
+  "instagram_story_id": "18040278257664638",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
