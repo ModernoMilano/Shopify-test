@@ -1140,5 +1140,22 @@
   "instagram_story_id": "17949609348147772",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "life_with",
+  "products": [
+   "doze-dog-pajamas"
+  ],
+  "assets": [
+   "cozycompanion-f_2026-12-24_0.jpg",
+   "cozycompanion-st_2026-12-24.jpg"
+  ],
+  "instagram_media_id": "18088524098395304",
+  "instagram_story_id": "18203957308384778",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
