@@ -1157,5 +1157,23 @@
   "instagram_story_id": "18203957308384778",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "playful",
+  "products": [
+   "buddy-plush-dog-toy"
+  ],
+  "assets": [
+   "cozycompanion-r_2026-12-25_v1_ig.mp4",
+   "cozycompanion-st_2026-12-25.jpg",
+   "cozycompanion-f_2026-12-25_0.jpg"
+  ],
+  "instagram_media_id": "unknown (reel call timed out; Windsor action history shows create_video_post succeeded 2026-12-25T16:45:43Z)",
+  "instagram_story_id": "18069146618800429",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
