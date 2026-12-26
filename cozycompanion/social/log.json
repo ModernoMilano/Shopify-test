@@ -1175,5 +1175,22 @@
   "instagram_story_id": "18069146618800429",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "playful",
+  "products": [
+   "nook-self-warming-pet-mat"
+  ],
+  "assets": [
+   "cozycompanion-f_2026-12-26_0.jpg",
+   "cozycompanion-st_2026-12-26.jpg"
+  ],
+  "instagram_media_id": "18101139575405422",
+  "instagram_story_id": "17978757156197221",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
