@@ -1264,5 +1264,22 @@
   "instagram_story_id": "17975007264246681",
   "facebook_pending": true,
   "facebook_error": "Confirm your identity before you can publish as this Page"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "am",
+  "source": "social/calendar_dec.json",
+  "theme": "care_tip",
+  "products": [
+   "haven-pet-den"
+  ],
+  "assets": [
+   "cozycompanion-f_2026-12-31_0.jpg",
+   "cozycompanion-st_2026-12-31.jpg"
+  ],
+  "instagram_media_id": "18348500650263341",
+  "instagram_story_id": "17882343645636525",
+  "facebook_pending": true,
+  "facebook_error": "Confirm your identity before you can publish as this Page"
  }
 ]
